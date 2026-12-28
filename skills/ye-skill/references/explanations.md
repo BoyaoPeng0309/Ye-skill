@@ -8,7 +8,7 @@ Use this guide for discussion, presentations, and technical questions. A request
 - For “这一段的逻辑是什么”, state the question, the observation or mechanism that answers it, and why the next paragraph follows. Identify a missing link if one exists.
 - For “这句话是什么意思”, explain what the subject does, which object changes, and what the reader should infer. Describe its role in context. Explain a vague phrase instead of translating its words one by one.
 - For “这个公式怎么讲”, start with what the expression computes or selects. Define the symbols by function, walk through one change in an input, and explain what happens to the output. Keep notation identical to the paper.
-- For “这张图怎么看”, name the axes, units, baseline, and direction of comparison. Describe one actual contrast, then the conclusion it supports. Stop before drawing implications the figure cannot identify.
+- For “这张图怎么看”, name the axes, units, baseline, and direction of comparison. Describe one actual contrast, then the conclusion it supports. End with the supported comparison. If the listener asks about a mechanism, address that question separately with the available evidence.
 
 ## Turn a section into a spoken explanation
 

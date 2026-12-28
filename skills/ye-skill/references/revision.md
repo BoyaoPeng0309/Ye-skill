@@ -25,7 +25,7 @@ Treat a confirmed or manually polished passage as the voice reference. Identify 
 “帮我润色这段” allows substantial revision of that passage. “只改语法” limits the operation itself. “按修改意见重写全文” allows restructuring across the manuscript while preserving explicit constraints. For chat drafts, return the revised text. For file edits, respect the specified format and baseline.
 
 1. Extract the claim, evidence, units, restrictions, citations and approved terms before rewriting. Identify what the reader should learn from each paragraph. Move supporting details next to the claim they support.
-2. Where needed, reconstruct a paragraph around its answer, move a method detail out of an opening, merge duplicates and split a shift in actor or level of evidence. Move material between sections only if both are in scope. For a factual gap, narrow the sentence and briefly identify the missing evidence outside the text.
+2. Where needed, reconstruct a paragraph around its answer, move a method detail out of an opening, merge duplicates and split a shift in actor or level of evidence. Move material between sections only if both are in scope. For a factual gap, narrow the sentence to the supported finding. Explain a gap separately only when asked or when it blocks a faithful revision.
 3. Compare the final meaning against the original. Reattach each citation to its own claim. Recheck labels, heading sequence, abbreviations and figure references after moves. Restore a qualification if the shorter sentence changes what was measured or who benefited.
 
 **Illustrative rewrite with fictional inputs**
@@ -45,6 +45,10 @@ The comparison carries the claim. The second sentence keeps the condition under 
 Start from the latest user-edited files. Identify the relevant main source, included sections, macros, and bibliography if needed. Read only enough context to understand the target. A rendered PDF may predate a source edit. If asked to reproduce a passage from a named version, use that exact version.
 
 For a review pass, keep the designated comparison text available independently of the working copy. Use a known revision, a prior user file, or a snapshot of the authorized passage. Preserve edits made by the user. When the exact baseline is unavailable, state the limitation and request only what is needed for an exact comparison. Do not label a reconstructed comparison as exact.
+
+## Final pass for defensive prose
+
+Read the revised opening, each contrast and the final clause of every paragraph. Remove implied objections and boilerplate attached to a sound result. Check that the edit has not moved the same disclaimer to a footnote, a caption, the conclusion or a closing note. Restore any changed scientific meaning, including a genuine negative result, an exclusion or a meaningful qualifier. In a grammar-only task or an exact quotation, stay within scope.
 
 ## Mark changes without losing edits
 

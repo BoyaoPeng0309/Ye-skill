@@ -27,7 +27,7 @@ For a fictional scheduling example, average delay was 24 ms under fixed scheduli
 
 > At peak load, mean delay fell from 24 ms with fixed scheduling to 16 ms with adaptive scheduling. Both schedulers averaged 7 ms under light load.
 
-If the question is “When does adaptive scheduling reduce delay?”, the first sentence gives the answer. If the question concerns test design, add the supported implication that the peak-load test distinguished the schedulers. The delay values alone cannot establish why the scheduler behaves differently.
+If the question is “When does adaptive scheduling reduce delay?”, the first sentence gives the answer. If the question concerns test design, add the supported implication that the peak-load test distinguished the schedulers. Explain a mechanism only when the study tested it or supplied evidence for an interpretation.
 
 ## Choose the argument that fits the evidence
 
@@ -44,7 +44,7 @@ If the question is “When does adaptive scheduling reduce delay?”, the first 
 
 1. **Statistical findings** establish the conditional comparison, magnitude and uncertainty. When the question asks which explanation accounts for a difference, answer that comparison first and show how the evidence separates the alternatives. Mention group composition only where it bears on the estimate being discussed.
 2. **Cases** add evidence unavailable in the aggregate. Start from an observed condition, follow the sequence in the recording or logs, and identify the physical consequence. Use visibility, timing, distance, road geometry or recorded control inputs when supplied. Refer back to the earlier result briefly without replaying its coefficients. If new counts are needed, state the subset and how it was selected. Distinguish descriptive observations from a new statistical analysis.
-3. **Discussion** connects the cases and estimates with previous research. State which explanation fits, what remains uncertain and who could use the finding under which conditions. Recommend a concrete test, design choice or regulatory action only to the degree supported. When Results and Discussion are separate, keep broader interpretations and recommendations here.
+3. **Discussion** connects the cases and estimates with previous research. Connect the best-supported explanation to the decision it informs. Include a specific uncertainty when it changes that decision. Recommend a concrete test, design choice or regulatory action only to the degree supported. When Results and Discussion are separate, keep broader interpretations and recommendations here.
 
 Group cases by shared physical sequence or engineering question. An unequal grouping or independent short paragraphs are preferable to forcing unrelated cases into symmetric headings. Use familiar scenario names. Keep a case separate when its only link to another is a convenient figure layout. Reorganize figures to match the evidence if authorized.
 
@@ -52,11 +52,11 @@ Group cases by shared physical sequence or engineering question. An unequal grou
 
 > A parked van blocked the view of the crossing in Fig. 3(a). The cyclist emerged from behind the van 1.2 s before impact. Braking began 0.4 s later, leaving 0.8 s before impact.
 
-The timing identifies a short braking window. Without internal logs, the video does not establish a detection failure, a controller delay or a driver's intent. A visible vehicle response and a recorded command require different evidence. If no mechanism is supported, state the observation and stop. When removing a speculative diagnosis, do not routinely replace it with a defensive disclaimer. State a material limit once if it changes the answer or directly addresses a reviewer.
+The final time interval completes the example. Stop there. Use the event documented by the source, such as first visibility in a particular view, deceleration onset or a recorded brake command. Keep a rejected interpretation out of the revised paragraph.
 
 ## Make later experiments answer the earlier claim
 
-For each validation claim, recover the earlier finding, population, baseline, metric, denominator and expected contrast. Identify which part the later experiment can test. Report agreement, disagreement and the unresolved part in the same passage. A second set of good results alone does not demonstrate agreement.
+For each validation claim, recover the earlier finding, population, baseline, metric, denominator and expected contrast. Report what agrees or differs on the shared measure. If selection or a change in protocol alters the interpretation, put that fact beside the comparison. Discuss an unresolved question only when it affects the stated objective.
 
 - Distinguish existence, frequency, magnitude and mechanism. One case can demonstrate possibility. A selected subset cannot establish the prevalence in a different population. If samples are paired, show a case-level comparison alongside the aggregate where supplied.
 - For a human study, state the available participant profile, group assignment and relevant viewing conditions. Distinguish a proportion of participants from a proportion of trials. Preserve what participants actually saw or heard. Identify a translation as such.
@@ -65,7 +65,7 @@ For each validation claim, recover the earlier finding, population, baseline, me
 
 **Fictional comparison**
 
-> In numerical simulations, both drivers benefited in 12 of 100 encounters. The same outcome occurred in 3 of 10 simulator trials selected for prolonged interaction. The simulator observations therefore establish joint benefit in selected prolonged interactions. Its frequency across all simulator encounters remains unknown.
+> Both drivers benefited in 12 of 100 simulated encounters. In the driving simulator, both benefited in 3 of 10 trials selected for prolonged interaction.
 
 If a prior study found the same thing under one condition, attach that comparison directly to the finding. For example, “At low demand, both rules yielded a mean delay of 10 s, consistent with the absence of a difference in the earlier study.” Use the source citation supplied with the manuscript. Do not imply a match in absolute values if only the pattern agrees.
 
@@ -81,10 +81,16 @@ Use one decisive contrast where possible. Avoid repeating every numerator as a p
 
 An interval spanning zero leaves the direction uncertain. Avoid both a firm increase and a claim of equivalence. Include a numerical interval in prose when it changes the interpretation or reporting requirements call for it. Otherwise let the table carry the detail.
 
+## Report limitations with a consequence
+
+Give a limitation space when the design changes the estimate, the comparison or the reader’s decision. If the study asks for a population rate but the second test sampled only initial successes, state that selection and its consequence. For example, “Retesting was restricted to initial successes, so the repeat rate estimates persistence among those cases.” If the paper already reports that conditional rate and asks only about persistence, the denominator carries the qualification.
+
+Do not soften an observed harm to make a paragraph sound confident. Preserve adverse events and null findings. Distinguish equal observed values from demonstrated equivalence. When a primary question remains unanswered, identify precisely what the evidence leaves open.
+
 ## Keep the prose precise
 
 - Put values in the sentence. “Delay decreased from 24 to 16 ms” is easier to follow than two parenthetical records. Leave the full set of values in the table.
 - Name the object measured. A system score, an event rate, and exposure over time describe different outcomes. Preserve each measure's direction, denominator, and baseline.
 - Keep percentage points distinct from a relative percentage change. Preserve exact values in the underlying record, detailed tables and precision-sensitive comparisons. Use readable approximations in narrative summaries as described in [the abstract guide](framing.md#put-the-main-number-in-context).
-- Introduce mechanisms as explanations only to the extent supported by the supplied text. If systems differ in many ways, a single input difference may be one reason for the observed pattern. Say so once, close to the observation.
+- Introduce mechanisms as explanations only to the extent supported by the supplied text. When several inputs vary together, report the comparison between configurations. Name a particular driver only with specific supporting evidence.
 - End the section with what the findings establish about the original question. Skip generic assurances of effectiveness. Avoid repeating the same observation in the caption, results, discussion, and conclusion.

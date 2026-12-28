@@ -21,6 +21,8 @@ This example demonstrates organization. A manuscript needs sources for the claim
 
 ## Compare with the closest predecessor
 
+Describe what each study measured and how that choice affects the current question. Avoid faulting a paper for a task outside its aims or adding a defense of the present study after each comparison.
+
 Identify the result that can be taken as given, the condition that differs here, and the comparison this motivates. Cite shared results briefly. Save detailed discussion for a difference that changes interpretation. Check whether the previous study used the same event definition and denominator before contrasting percentages. Avoid claims such as “the first” without the necessary coverage.
 
 ## Keep attribution local

@@ -19,6 +19,8 @@ Use a reader’s transfer question. If the closest paper had already answered it
 
 For instance, if earlier work measured one decision and the current task involves repeated decisions, explain what can change between decisions and why a single observation cannot show it. A statistic about deployment alone cannot establish that interaction with human drivers limits deployment. Remove that leap unless the manuscript supplies the link. Introduce a theoretical label only when its role is clear.
 
+Explain the gap through the decision that previous evidence leaves open. Describe the proposed contribution in terms of the comparison or capability it adds. Leave hypothetical objections to the new work out of the opening.
+
 ## Repair repetition in the opening
 
 Give the opening paragraph the practical question and the next paragraph the unresolved issue. If both paragraphs describe the same inputs, trends, or system categories, define them once. Use the saved space for the consequence of the gap.

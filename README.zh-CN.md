@@ -22,14 +22,14 @@
 
 <a name="try"></a>
 
-## ⚡ 从几行实验笔记写出方法段
+## ⚡ 从实验笔记写出方法和结果
 
 安装后，将下面的指令粘贴到新会话即可试写，无需提供稿件。
 
 ```text
 $ye-skill
 根据下列虚构笔记，各写一段英文 Methods 和 Results。
-再用中文指出一项证据不足的结论。
+结果段先写总体差异，再写分组比较。仅返回英文正文。
 
 100 对邻车切入场景，每对共享初始场景和此前的相机观测。
 在邻车完成换道时接管自车，前车沿脚本轨迹行驶。
@@ -57,7 +57,7 @@ $ye-skill
 
 [✎ 可编辑 SVG](skills/ye-skill/references/style-examples/design.svg) &nbsp;·&nbsp; [方法写作指南](skills/ye-skill/references/methods.md)
 
-沿着回箭头读图。自车的转向和制动会改变下一帧看到的画面。前车始终按脚本行驶，因此这里的闭环只涉及自车。
+自车每执行一次动作，模拟器就根据新的位姿渲染下一帧。两次运行中，前车沿同一条预设轨迹行驶。
 
 ### 02 &nbsp; 两秒内，两车的间距怎样变化？
 
@@ -65,7 +65,7 @@ $ye-skill
 
 [✎ 可编辑 SVG](skills/ye-skill/references/style-examples/rollout.svg) &nbsp;·&nbsp; [轨迹 CSV](skills/ye-skill/references/style-examples/trace.csv) · [科研绘图指南](skills/ye-skill/references/figure.md)
 
-前车保持 8 m/s，自车初速均为 14 m/s。四帧策略在这个案例中提前 0.8 秒制动。**它是否提前 0.8 秒识别了前车？** 速度曲线无法回答这个问题。
+前车保持 8 m/s，自车初速均为 14 m/s。这个案例中，四帧组比单帧组早 0.8 秒开始减速。切入后第 2 秒，四帧组仍有 4.8 米间距，单帧组与前车发生接触。
 
 <details>
 <summary><strong>🧮 复算最后的 4.8 米</strong></summary>
@@ -74,13 +74,13 @@ $ye-skill
 
 </details>
 
-### 03 &nbsp; 净少 5 次碰撞，只有 5 个场景发生变化吗？
+### 03 &nbsp; 哪些场景的碰撞结果发生了变化？
 
 ![8 对仅单帧碰撞，3 对仅四帧碰撞，4 对均碰撞，85 对均未碰撞。](skills/ye-skill/references/style-examples/pairs.svg)
 
 [✎ 可编辑 SVG](skills/ye-skill/references/style-examples/pairs.svg) &nbsp;·&nbsp; [配对计数 CSV](skills/ye-skill/references/style-examples/pairs.csv)
 
-**有 11 对场景的结果不同。** 其中 8 对仅单帧策略发生碰撞，另 3 对仅四帧策略发生碰撞。只写净变化，读者就看不到这 3 个反向案例。
+**有 11 对场景的结果不同。** 其中 8 对仅单帧组发生碰撞，另 3 对仅四帧组发生碰撞。
 
 ### 04 &nbsp; 差异集中在哪组场景？
 
@@ -88,11 +88,11 @@ $ye-skill
 
 [✎ 可编辑 SVG](skills/ye-skill/references/style-examples/comparison.svg) &nbsp;·&nbsp; [图表排版](skills/ye-skill/references/figures-tables.md) · [19 种图表布局](skills/ye-skill/references/visual-style.md)
 
-初始间距至少为 12 米时，两套策略各发生 2 次碰撞，但只有 1 次发生在同一场景中。12 米是预设的分组界限，现有结果无法确定效应从何处开始出现。
+初始间距至少为 12 米时，两套策略各发生 2 次碰撞，其中 1 次发生在同一场景中。
 
 <a name="edit"></a>
 
-## ✍️ 怎样把一句笼统的判断改成结果段
+## ✍️ 从笼统评价到具体发现
 
 **修改前**
 
@@ -100,13 +100,13 @@ $ye-skill
 
 **修改后 · Results**
 
-> Across 100 paired cut-ins, the four-frame policy recorded 7 collisions and the one-frame policy recorded 12. The difference was confined to the 50 scenarios with initial gaps below 12 m, where the respective counts were 5 and 10. At larger gaps, both policies recorded 2 collisions. Three collisions occurred only with the four-frame policy.
+> Across 100 paired cut-ins, collisions fell from 12 with one frame to 7 with four frames. In the 50 scenarios with initial gaps below 12 m, the counts fell from 10 to 5. Each policy recorded 2 collisions in the other 50 scenarios. Three collisions occurred only with four frames.
 
-| 原稿措辞 | 要支撑这句话还缺什么 |
+| 这句话要交代什么 | 可直接使用的证据 |
 |---|---|
-| *significantly* | 不确定性估计或适合配对设计的统计分析 |
-| *driving safety* | 更广泛的场景和安全指标，本例仅记录两秒内与脚本前车的接触 |
-| *detecting cut-ins earlier* | 跨场景且时间对齐的感知证据 |
+| 观察到的变化 | 每 100 个场景中，发生碰撞的场景从 12 个减至 7 个 |
+| 差异集中在哪里 | 初始间距小于 12 米的 50 个场景中，碰撞数从 10 降至 5 |
+| 哪些结果值得单独报告 | 有 3 个场景仅四帧组发生碰撞 |
 
 ### 💬 审稿人追问
 
@@ -114,7 +114,7 @@ $ye-skill
 
 **回复示例**
 
-> No. Both policies collided in 4 of the 12 scenarios in which the single-frame policy collided. In 3 other scenarios, only the four-frame policy collided. The lower total therefore includes changes in both directions.
+> No. Of the 12 scenarios with a single-frame collision, 4 also ended in a collision with four frames. The four-frame policy collided in 3 additional scenarios.
 
 [结果分析](skills/ye-skill/references/results.md) · [审稿回复](skills/ye-skill/references/response.md)
 
@@ -156,7 +156,7 @@ $ye-skill 用我提供的案例和总体数据设计双栏图。先说明共同�
 $ye-skill
 从观测到动作，再到下一帧，追踪一次完整更新。
 哪些交通参与者会响应自车，哪些轨迹固定？
-找出仅凭制动行为推断感知过程的句子。
+用两句话写出减速时刻和最终车距，作为图注。
 ```
 
 </details>

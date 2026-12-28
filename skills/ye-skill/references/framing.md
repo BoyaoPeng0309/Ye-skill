@@ -15,9 +15,11 @@ Before drafting, express the question, the main answer, and its practical conseq
 
 If the author asks to synchronize only the abstract and conclusion, use the accepted body as context. Leave the introduction, figures, and claims in the body untouched.
 
+Use the actual population or test condition in the finding. Let the final sentence carry the answer or its practical consequence. Omit routine warnings about transfer, generic future work and a second list of caveats. Preserve material uncertainty in a standalone abstract even if the same estimate appears in Results.
+
 ## Choose what earns space
 
-Identify the finding that changes the reader's decision and the strongest boundary on that finding. Privately match each claim in the title, highlights and abstract to a specific Results passage and exhibit. If the main comparison exists only in a table, give it a substantive explanation in Results when authorized. Otherwise narrow the claim or flag the mismatch. Leave routine checks, intermediate metrics and backup comparisons in their proper section or supplement. Keep adverse outcomes and uncertainty that affect interpretation.
+Identify the finding that changes the reader's decision and any condition that changes the answer. Privately match each claim in the title, highlights and abstract to a specific Results passage and exhibit. If the main comparison exists only in a table, give it a substantive explanation in Results when authorized. Otherwise narrow the claim. Flag the mismatch in a requested critique. Leave routine checks, intermediate metrics and backup comparisons in their proper section or supplement. Keep adverse outcomes and uncertainty that affect interpretation.
 
 ## Title
 
@@ -43,7 +45,7 @@ Give each highlight a different takeaway. Lead with the comparison or condition,
 
 ## Conclusion
 
-Open with the answer to the research question in the terms used in the introduction. Retain a short reminder of the enabling method when it clarifies what was achieved. Identify a condition under which the answer changes. Close by returning to the problem in the opening paragraph. Explain what a reader can now decide or understand, and keep the implication within the scope of the finding.
+Open with the answer to the research question in the terms used in the introduction. Retain a short reminder of the enabling method when it clarifies what was achieved. Include a condition when the evidence shows that it changes the answer. Close by returning to the problem in the opening paragraph. Explain what a reader can now decide or understand, and keep the implication within the scope of the finding.
 
 **Illustrative closing**
 

@@ -18,7 +18,7 @@ Use the manuscript's preferred reference form consistently. A compact LaTeX defa
 
 ## Captions
 
-Identify the subject and comparison first. Give the meaning of panels, the controlling condition, and any unusual encoding needed to read the result. For a difference, state the subtraction direction and baseline. For box plots or uncertainty bars, use the supplied definitions. Define which series belongs to which axis when two scales are used. Avoid a second interpretation paragraph in the caption.
+Identify the subject and comparison first. Give the meaning of panels, the controlling condition, and any unusual encoding needed to read the result. For a difference, state the subtraction direction and baseline. For box plots or uncertainty bars, use the supplied definitions. Define which series belongs to which axis when two scales are used. A self-contained caption names the measured event, reference and relevant sample. Keep the definitions needed to interpret the display. Omit hypothetical objections, untested mechanisms and generic cautions.
 
 Name the groups directly in the legend or caption, including the control. Use classification names that match the measured outcome. If one category contains another, either show the nesting or label disjoint regions explicitly. Put a key proportion and its denominator next to the relevant region when legible. For a change, name what is subtracted from what on the axis or in the caption. Say what varies across panels and where to start reading.
 

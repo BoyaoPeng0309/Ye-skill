@@ -79,6 +79,8 @@ Name the contrast the procedure makes possible. For example, “The same arrival
 
 ## Connect the description to the diagram
 
+State assumptions and exclusions once where they define the procedure. For example, “The lead vehicle followed a scripted path. Each ego action updated the camera pose for the next frame.” Give the consequence of a design choice when it changes reproduction or interpretation. Omit a list of alternative experiments the authors could have run.
+
 Identify the step that would be hard to reconstruct from the prose. In the packet example, the selected pair persists while power changes. Use exactly those names in the diagram and the surrounding text. For choosing views and tracing arrows, see [Designing a research figure](figure.md#model-architecture).
 
 ## Equations and notation

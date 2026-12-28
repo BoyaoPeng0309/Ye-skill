@@ -74,7 +74,7 @@ Use [the case and discussion guidance](results.md) to identify what the images a
 - **Comparison:** put systems or cases in rows and matched moments in columns. Keep the reference frame, crop, viewpoint and object identities stable. Align by event rather than clock time when that is the intended comparison, and say so.
 - **Failure or mechanism:** show the last state shared by the alternatives and the first point of divergence. Mark the object involved in the outcome, which may differ from the one that initiated the interaction.
 
-Use each view for a separate purpose. A plan view can show relative positions, a sensor view what was visible, and a speed or distance trace when the response changed. Align the frame times with the trace. Do not present a schematic as a recorded frame, or infer an unobserved intention from a trajectory.
+Use each view for a separate purpose. A plan view can show relative positions, a sensor view what was visible, and a speed or distance trace when the response changed. Align the frame times with the trace. Label the event actually recorded. Keep speculative alternatives and rebuttals out of callouts. Do not present a schematic as a recorded frame, or infer an unobserved intention from a trajectory.
 
 ## Visual design
 

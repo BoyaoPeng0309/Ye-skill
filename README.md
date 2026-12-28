@@ -22,14 +22,14 @@ Two end-to-end driving policies start from the same scene. One sees the current 
 
 <a name="try"></a>
 
-## ⚡ Turn notes into a Methods paragraph
+## ⚡ Turn notes into Methods and Results
 
 Paste this in a new session after installation. Everything needed for the task is in the prompt.
 
 ```text
 $ye-skill
 Draft one Methods paragraph and one Results paragraph in English.
-Use these fictional notes. Identify one claim the data cannot support.
+Use the fictional notes below. Give the main comparison first in Results.
 
 100 paired cut-ins. Match the starting scene and camera history.
 At lane-change completion, start ego control. The lead follows a script.
@@ -57,7 +57,7 @@ At least 12 m         1          1          1          47
 
 [✎ Editable SVG](skills/ye-skill/references/style-examples/design.svg) &nbsp;·&nbsp; [Methods guide](skills/ye-skill/references/methods.md)
 
-Follow the return arrow. Steering and braking change the next image the ego vehicle sees. The lead vehicle follows its script throughout. A claim that surrounding traffic reacts to the ego would require a different design.
+Each ego action changes the camera pose for the next frame. The lead vehicle follows the same scripted path in both runs.
 
 ### 02 &nbsp; What happened in those two seconds?
 
@@ -65,7 +65,7 @@ Follow the return arrow. Steering and braking change the next image the ego vehi
 
 [✎ Editable SVG](skills/ye-skill/references/style-examples/rollout.svg) &nbsp;·&nbsp; [Trace CSV](skills/ye-skill/references/style-examples/trace.csv) · [Figure design](skills/ye-skill/references/figure.md)
 
-The lead car travels at 8 m/s. Both ego vehicles start at 14 m/s. The four-frame policy begins braking 0.8 s earlier in this example. **When did it detect the other vehicle?** The speed traces cannot answer that question.
+The lead car travels at 8 m/s and the ego starts at 14 m/s. With four frames, the ego starts slowing 0.8 s earlier. At 2 s, the four-frame run ends with a 4.8 m gap and the single-frame run ends in contact.
 
 <details>
 <summary><strong>🧮 Check the final clearance</strong></summary>
@@ -74,13 +74,13 @@ The initial closing speed is 6 m/s. The four-frame policy closes 1.2 m in 0.2 s.
 
 </details>
 
-### 03 &nbsp; Did only five scenarios change?
+### 03 &nbsp; Which pairs had different outcomes?
 
 ![Eight pairs have contact only with one frame, three only with four frames, four with both and 85 with neither.](skills/ye-skill/references/style-examples/pairs.svg)
 
 [✎ Editable SVG](skills/ye-skill/references/style-examples/pairs.svg) &nbsp;·&nbsp; [Paired counts CSV](skills/ye-skill/references/style-examples/pairs.csv)
 
-**Eleven pairs changed outcome.** Eight favored the four-frame policy and three favored the one-frame policy. Reporting only the net difference would hide the three new collisions.
+**The outcomes differed in 11 pairs.** Eight collisions occurred only with one frame and three only with four frames.
 
 ### 04 &nbsp; Where did the rates differ?
 
@@ -88,11 +88,11 @@ The initial closing speed is 6 m/s. The four-frame policy closes 1.2 m in 0.2 s.
 
 [✎ Editable SVG](skills/ye-skill/references/style-examples/comparison.svg) &nbsp;·&nbsp; [Table layout](skills/ye-skill/references/figures-tables.md) · [19 visual patterns](skills/ye-skill/references/visual-style.md)
 
-At gaps of at least 12 m, both policies recorded two collisions. Only one of those scenarios was common to both policies. The grouping alone cannot establish a 12 m threshold.
+At initial gaps of 12 m or more, each policy recorded two collisions. One scenario was common to both.
 
 <a name="edit"></a>
 
-## ✍️ From a broad claim to a defensible result
+## ✍️ Write the result in terms of the measured outcome
 
 **Original draft**
 
@@ -100,13 +100,13 @@ At gaps of at least 12 m, both policies recorded two collisions. Only one of tho
 
 **Revised Results**
 
-> Across 100 paired cut-ins, the four-frame policy recorded 7 collisions and the one-frame policy recorded 12. The difference was confined to the 50 scenarios with initial gaps below 12 m, where the respective counts were 5 and 10. At larger gaps, both policies recorded 2 collisions. Three collisions occurred only with the four-frame policy.
+> Across 100 paired cut-ins, collisions fell from 12 with one frame to 7 with four frames. In the 50 scenarios with initial gaps below 12 m, the counts fell from 10 to 5. Each policy recorded 2 collisions in the other 50 scenarios. Three collisions occurred only with four frames.
 
-| Phrase in the draft | What a reviewer would need |
+| What the sentence adds | Evidence to use |
 |---|---|
-| *significantly* | An uncertainty estimate or a suitable paired analysis |
-| *driving safety* | Evidence beyond contact with one scripted vehicle over two seconds |
-| *detecting cut-ins earlier* | Time-aligned detection evidence across cases |
+| Overall change | 12 collisions with one frame and 7 with four frames per 100 scenarios |
+| Where the counts differ | 10 versus 5 collisions in the 50 scenarios with gaps below 12 m |
+| Cases that went the other way | 3 collisions occurred only with four frames |
 
 ### 💬 A reviewer asks
 
@@ -114,7 +114,7 @@ At gaps of at least 12 m, both policies recorded two collisions. Only one of tho
 
 **Reply**
 
-> No. Both policies collided in 4 of the 12 scenarios in which the single-frame policy collided. In 3 other scenarios, only the four-frame policy collided. The lower total therefore includes changes in both directions.
+> No. Of the 12 scenarios with a single-frame collision, 4 also ended in a collision with four frames. The four-frame policy collided in 3 additional scenarios.
 
 [Results guide](skills/ye-skill/references/results.md) · [Reviewer replies](skills/ye-skill/references/response.md)
 
@@ -124,7 +124,7 @@ At gaps of at least 12 m, both policies recorded two collisions. Only one of tho
 
 | Starting material | Useful request |
 |---|---|
-| [Title and abstract](skills/ye-skill/references/framing.md) | Keep one decisive result and its boundary. Check the title against it. |
+| [Title and abstract](skills/ye-skill/references/framing.md) | Keep one decisive result and the condition that explains the contrast. Check the title against it. |
 | [Introduction](skills/ye-skill/references/introduction.md) and [related work](skills/ye-skill/references/related-work.md) | Match each gap to the comparison that can resolve it. Keep citations beside the claims they support. |
 | [Methods](skills/ye-skill/references/methods.md) | Trace one update from observation to action. Separate fixed inputs from decisions made again. |
 | [Language](skills/ye-skill/references/language.md) and [revision](skills/ye-skill/references/revision.md) | Rewrite only this paragraph. Preserve the approved opening, equations and citation keys. |
@@ -159,7 +159,7 @@ Name the common reference and what each panel adds. Wait before drawing.
 $ye-skill
 Trace one step from observation to action and back to the next observation.
 Which actors respond to the ego? Which trajectories are fixed?
-Flag every claim about perception that relies on braking alone.
+Write a two-sentence caption using the event times and final gap.
 ```
 
 </details>

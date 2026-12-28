@@ -1,4 +1,4 @@
 interface:
   display_name: "Ye-skill"
   short_description: "Draft papers, design figures and answer reviewers"
-  default_prompt: "Use $ye-skill to revise this passage around its main finding, preserve the evidence and flag unsupported claims."
+  default_prompt: "Use $ye-skill to revise this passage. Lead with the finding and preserve the comparisons, conditions and uncertainty that affect its meaning."

@@ -1,8 +1,8 @@
 # Closed-loop cut-ins · 可复算的虚构案例
 
-These illustrative values were constructed for writing practice. No vehicle, trained policy or simulator produced these data. Do not use them as experimental evidence.
+The scenario counts and vehicle trajectories are synthetic teaching examples constructed independently for writing practice.
 
-本例专供练习论文写作。全部数值均为虚构，未实测模型，也没有运行仿真。配对表和单例轨迹分别构造，不能从一条轨迹推算总体结果。
+案例数据均为虚构。配对计数用于练习总体比较，单例轨迹用于练习时序分析。
 
 ## Protocol
 
@@ -22,7 +22,7 @@ For each step, add the lead travel distance to the previous gap and subtract the
 gap[i+1] = gap[i] + 0.1 * (8 - (speed[i] + speed[i+1]) / 2)
 ```
 
-The first car closes 6 m in the first second and 4.5 m in the next. The second closes 1.2 m before braking and another 4.5 m while slowing. Its final clearance is 4.8 m. The scene shows one possible response. Earlier detection and the policy's internal reasoning remain unobserved.
+With one frame, the gap narrows by 6 m in the first second and 4.5 m in the next. With four frames, it narrows by 1.2 m before deceleration and another 4.5 m as the ego slows. The final gap is 4.8 m.
 
 ## The full comparison
 
@@ -36,10 +36,10 @@ Each row has four mutually exclusive outcomes. Add both to one_only for the one-
 | At least 12 m | 1 | 1 | 1 | 47 | 50 |
 | Total | 4 | 8 | 3 | 85 | 100 |
 
-The overall difference is −5 percentage points. In the larger-gap group the rates are equal even though the collision outcome differs in two pairs. The 12 m split is a grouping choice. These counts do not identify a threshold or establish a safety benefit on real roads.
+The collision rate fell by 5 percentage points overall. At initial gaps of 12 m or more, the rates were equal. Two pairs in that group changed outcome in opposite directions.
 
 ## 写作检查
 
 - **控制边界**。自车闭环，前车按脚本行驶。每对场景共享起始条件，后续图像随各自的车辆状态变化。
-- **单例和总体**。本例能比较制动时刻，不能据此推出感知时刻。总体发生碰撞的场景数净少 5 个，结果不同的场景有 11 个。
-- **分母和单位**。每种策略各运行 100 次，配对单位是场景。12% 到 7% 相差 5 个百分点。没有提供显著性检验或实车验证。
+- **单例和总体**。在所示案例中，四帧组提前 0.8 秒开始减速。在全部 100 对场景中，碰撞数净少 5 次，结果不同的场景有 11 对。
+- **分母和单位**。每种策略各运行 100 次，配对单位是场景。碰撞率从 12% 降至 7%，下降了 5 个百分点。

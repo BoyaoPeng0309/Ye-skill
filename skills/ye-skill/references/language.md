@@ -4,6 +4,28 @@
 
 Apply these to manuscript prose, abstracts, highlights, captions, table notes and the author's side of replies. Follow an explicit narrower request, verbatim material and required venue style first. Preserve technical names and meaningful punctuation. When polishing an accepted passage, fix only the concrete issue in scope.
 
+### Direct scientific prose · 不写防御性套话
+
+Keep evidence checks internal during drafting. Distinguish three tasks.
+
+1. **Manuscript.** State the measured change, association or tested mechanism. Replace an inflated claim with the strongest accurate sentence. Stop there if the next sentence only denies a claim the paper never makes.
+2. **Critique.** Identify the precise mismatch when requested. Explain its consequence once, beside a proposed revision and outside the manuscript. Respect requests for text only.
+3. **Limitations or direct questions.** Address the actual source of uncertainty and its effect on the answer. A required disclosure, an inconclusive primary outcome or a material selection effect belongs in the text. Keep the relevant qualifier even when compressing.
+
+Scan for unsolicited disclaimers, invented objections, ritual future work, repeated scope reminders and stacks of modal verbs. Phrases such as “does not necessarily imply”, “should be interpreted with caution”, “it is important to note”, “可能在一定程度上”, “值得注意的是”, “并不能据此推断” and “仍需进一步验证” trigger a meaning check. Never run a blind replacement. Remove the entire redundant proposition, including a preceding rhetorical question. When a qualifier carries information, name the condition or uncertainty precisely.
+
+**Worked edits with fictional inputs**
+
+| Input | Manuscript wording |
+|---|---|
+| Recorded brake onset at 0.2 s versus 1.0 s. Final gap with four frames of 4.8 m. The draft speculates about earlier detection. | In this cut-in, braking began 0.8 s earlier with four frames. The final gap was 4.8 m. |
+| 仅有车速记录。四帧组在 0.2 秒开始减速，单帧组在 1.0 秒开始减速。 | 四帧组在切入后 0.2 秒开始减速，比单帧组早 0.8 秒。 |
+| A field survey found an association between longer headways and fewer hard stops. | Longer headways were associated with fewer hard stops. |
+| In 40 trials all packets arrived within 20 ms. The draft adds a general warning about other deployments. | All packets arrived within 20 ms in the 40 trials. |
+| 仅复测初筛成功的 20 个场景，其中 15 个通过。 | 在初筛成功并接受复测的 20 个场景中，15 个通过了复测。 |
+
+Use the term that matches the input. Speed traces support deceleration timing. Brake records support brake timing. If the reviewer explicitly asks whether detection times were recorded, answer that question using the supplied records. Keep it out of an unrelated Results paragraph.
+
 ### Punctuation and rhythm
 
 - Write direct sentences. Avoid explanatory colons, semicolons, em dashes and parenthetical en dashes (including their LaTeX equivalents), decorative quotation marks, list separators such as 、 and ornamental middle dots. Write the relation as a verb or split the sentence. Never replace every dash with a comma.
@@ -79,7 +101,7 @@ Use these illustrative rewrites only if the source supplies the details.
 | A load-dependent resource allocation adjustment is performed. | The scheduler adjusts the number of slots as the load changes. |
 | The controller exhibits a degradation in performance. | The controller takes longer to settle after a load change. |
 | This result demonstrates the superiority of the proposed approach. | At peak load, the proposed scheduler reduced queueing delay. |
-| It should be noted that these results are only valid under the tested operating conditions. | At the two tested loads, both controllers met the deadline. |
+| Both controllers met the deadline at the two tested loads. It should be noted that no other load was tested. | At the two tested loads, both controllers met the deadline. |
 
 If the inputs are unspecified, ask for the missing detail only when it matters. Otherwise remove the vague modifier or stay at the level the draft supports.
 
@@ -97,6 +119,6 @@ When an observation and its interpretation say the same thing, retain the observ
 
 ## Keep qualifications useful
 
-Keep a condition when dropping it would extend the finding to another setting, baseline, or population. Use “may” for a proposed explanation and a direct verb for the observation. One well-placed condition usually suffices. Delete repeated defenses against hypothetical criticism, empty intensifiers, and unsupported claims of priority.
+Keep a condition when dropping it would extend the finding to another setting, baseline, or population. Use a direct verb for observations. Mark a supported hypothesis once and omit speculation that adds no explanatory value. One well-placed condition usually suffices. Delete repeated defenses against hypothetical criticism, empty intensifiers, and unsupported claims of priority.
 
 Split long clauses at a change of actor or argument. Keep subjects near verbs. Prefer a short sentence to a chain of parenthetical remarks, noun modifiers, or abstract lists. Read the edited text once for the author's style and again for factual meaning. A punctuation fix fails if it reverses a sign, loses a denominator, weakens a necessary limitation or breaks a reference.
