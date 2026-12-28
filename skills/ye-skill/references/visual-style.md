@@ -6,11 +6,13 @@
 
 ### Editable examples
 
-The three examples use a fictional bus priority study. Inspect the relevant SVG at final width. If your viewer does not display SVG, read the labels in its source or render a local preview.
+[Closed-loop driving example and source data](style-examples/case.md). All counts and trajectories are synthetic. Select an example by its purpose. The figure numbers within this case are independent of the layout index below.
 
-- [Study design](style-examples/design.svg) places the same intersection beside two signal plans. Compare the moment of arrival with the phase change.
-- [Results](style-examples/delay.svg) pairs the two plans across peak and off-peak traffic on a common scale. Equal means occupy one position.
-- [Table](style-examples/comparison.svg) separates the two vehicle groups, showing the reference, intervention and signed difference. Use the native table tools for the final manuscript.
+- [Opening comparison](style-examples/cut-in.svg) links a maneuver with aggregate counts. Keep the last state readable when animation is disabled.
+- [Method](style-examples/design.svg) separates the camera input, action and feedback. Follow the arrow back to the updated observation.
+- [Case](style-examples/rollout.svg) aligns two runs at the end of a lane change. Match each snapshot to the time axis and check units against [trace data](style-examples/trace.csv).
+- [Paired outcomes](style-examples/pairs.svg) shows both directions of change. Verify the margins against [counts](style-examples/pairs.csv).
+- [Table](style-examples/comparison.svg) keeps rates and percentage-point differences separate. Use a native table in the manuscript.
 
 | 需要解决的读图问题 | 布局编号 | 重点看什么 |
 |---|---|---|

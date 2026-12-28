@@ -1,10 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 316" width="1120" height="316" role="img" aria-label="Fictional delay estimates and paired contrasts">
-<title>Fictional delay estimates and paired contrasts</title><style>text{font:20px Arial,sans-serif;fill:#183447}.h{font-weight:700;font-size:23px}.s{font-size:17px;fill:#496371}.k{font:700 16px 'Courier New',monospace;letter-spacing:1px;fill:#11736d}.dark{fill:#183447}.white{fill:white;font-weight:bold}.t{fill:#04736f}.o{fill:#ac531e}</style>
-<rect width="1120" height="316" rx="14" fill="#f6f9f9"/><path d="M32 30h1056M32 272h1056" stroke="#17394b" stroke-width="2.4"/>
-<text x="45" y="66" class="h" text-anchor="start">Vehicle group</text><text x="328" y="66" class="h" text-anchor="start">Demand</text><text x="645" y="66" class="h" text-anchor="end">Fixed (s)</text><text x="831" y="66" class="h" text-anchor="end">Priority (s)</text><text x="1067" y="66" class="h" text-anchor="end">Difference (s)</text>
-<path d="M32 82h1056M32 177h1056" stroke="#8eabae"/><text x="45" y="114" class="" text-anchor="start">Bus</text><text x="328" y="114" class="" text-anchor="start">Off-peak</text><text x="645" y="114" class="" text-anchor="end">18</text><text x="831" y="114" class="" text-anchor="end">18</text><text x="1067" y="114" class="" text-anchor="end">0</text>
-<rect x="319" y="132" width="769" height="41" fill="#e1f0ee"/><text x="328" y="161" class="" text-anchor="start">Peak</text><text x="645" y="161" class="" text-anchor="end">36</text><text x="831" y="161" class="" text-anchor="end">24</text><text x="1067" y="161" class="t" text-anchor="end">−12</text>
-<text x="45" y="208" class="" text-anchor="start">Cross street</text><text x="328" y="208" class="" text-anchor="start">Off-peak</text><text x="645" y="208" class="" text-anchor="end">11</text><text x="831" y="208" class="" text-anchor="end">11</text><text x="1067" y="208" class="" text-anchor="end">0</text>
-<rect x="319" y="226" width="769" height="41" fill="#e1f0ee"/><text x="328" y="255" class="" text-anchor="start">Peak</text><text x="645" y="255" class="" text-anchor="end">14</text><text x="831" y="255" class="" text-anchor="end">19</text><text x="1067" y="255" class="o" text-anchor="end">+5</text>
-<text x="34" y="301" class="s" text-anchor="start">Fictional example. Shading identifies peak demand. Negative differences indicate shorter mean delay with priority.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="349" viewBox="0 0 1200 349" role="img" aria-label="Collision counts by initial bumper gap for matched cut-in scenarios"><title>Collision counts by initial bumper gap for matched cut-in scenarios</title>
+<defs><style>text{font-family:Arial,Helvetica,sans-serif}.serif{font-family:Georgia,serif}.mono{font-family:Consolas,monospace;letter-spacing:1.2px}</style>
+<linearGradient id="fog" x2="0.3" y2="1"><stop stop-color="#bfdef2"/><stop offset="1" stop-color="#fff3dc"/></linearGradient>
+<linearGradient id="asphalt" x2="0.3" y2="1"><stop stop-color="#526779"/><stop offset="1" stop-color="#34495e"/></linearGradient>
+<linearGradient id="glaze" x2="0.3" y2="1"><stop stop-color="#44647a"/><stop offset="1" stop-color="#152839"/></linearGradient>
+<linearGradient id="deep" x2="0.3" y2="1"><stop stop-color="#102d41"/><stop offset="1" stop-color="#0b4451"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1200" height="349" rx="15" fill="#ffffff" />
+<text x="34" y="44" font-size="20" fill="#007c73" font-weight="700" text-anchor="start" class="mono">04</text>
+<text x="97" y="45" font-size="29" fill="#112e43" font-weight="700" text-anchor="start" class="">Collision counts by initial gap</text>
+<text x="1164" y="43" font-size="17" fill="#496074" font-weight="600" text-anchor="end" class="mono">ILLUSTRATIVE</text>
+<path d="M34 66L1165 66" fill="none" stroke="#dae4e9" stroke-width="2" />
+<path d="M35 86L1165 86" fill="none" stroke="#112e43" stroke-width="2.4" />
+<rect x="35" y="229" width="1130" height="50" rx="0" fill="#e9f5f3" />
+<text x="48" y="118" font-size="24" fill="#112e43" font-weight="700" text-anchor="start" class="serif">Initial gap</text>
+<text x="392" y="118" font-size="24" fill="#112e43" font-weight="700" text-anchor="middle" class="serif">Pairs</text>
+<text x="621" y="118" font-size="24" fill="#285eb9" font-weight="700" text-anchor="middle" class="serif">One frame</text>
+<text x="865" y="118" font-size="24" fill="#007c73" font-weight="700" text-anchor="middle" class="serif">Four frames</text>
+<text x="1070" y="118" font-size="24" fill="#112e43" font-weight="700" text-anchor="middle" class="serif">Δ rate (pp)</text>
+<text x="48" y="166" font-size="26" fill="#112e43" font-weight="400" text-anchor="start" class="serif">Under 12 m</text>
+<text x="392" y="166" font-size="26" fill="#112e43" font-weight="400" text-anchor="middle" class="serif">50</text>
+<text x="621" y="166" font-size="26" fill="#112e43" font-weight="400" text-anchor="middle" class="serif">10 / 50</text>
+<text x="865" y="166" font-size="26" fill="#112e43" font-weight="400" text-anchor="middle" class="serif">5 / 50</text>
+<text x="1070" y="166" font-size="26" fill="#112e43" font-weight="400" text-anchor="middle" class="serif">−10</text>
+<text x="48" y="214" font-size="26" fill="#112e43" font-weight="400" text-anchor="start" class="serif">12 m or more</text>
+<text x="392" y="214" font-size="26" fill="#112e43" font-weight="400" text-anchor="middle" class="serif">50</text>
+<text x="621" y="214" font-size="26" fill="#112e43" font-weight="400" text-anchor="middle" class="serif">2 / 50</text>
+<text x="865" y="214" font-size="26" fill="#112e43" font-weight="400" text-anchor="middle" class="serif">2 / 50</text>
+<text x="1070" y="214" font-size="26" fill="#112e43" font-weight="400" text-anchor="middle" class="serif">0</text>
+<text x="48" y="262" font-size="26" fill="#112e43" font-weight="700" text-anchor="start" class="serif">All scenarios</text>
+<text x="392" y="262" font-size="26" fill="#112e43" font-weight="700" text-anchor="middle" class="serif">100</text>
+<text x="621" y="262" font-size="26" fill="#112e43" font-weight="700" text-anchor="middle" class="serif">12 / 100</text>
+<text x="865" y="262" font-size="26" fill="#112e43" font-weight="700" text-anchor="middle" class="serif">7 / 100</text>
+<text x="1070" y="262" font-size="26" fill="#112e43" font-weight="700" text-anchor="middle" class="serif">−5</text>
+<path d="M35 133L1165 133" fill="none" stroke="#112e43" stroke-width="1.3" />
+<path d="M35 228L1165 228" fill="none" stroke="#112e43" stroke-width="1" />
+<path d="M35 280L1165 280" fill="none" stroke="#112e43" stroke-width="2.4" />
+<text x="47" y="321" font-size="22" fill="#496074" font-weight="400" text-anchor="start" class="">Δ rate = four-frame rate minus one-frame rate, in percentage points. Contact within 2 s counts once.</text>
 </svg>

@@ -4,62 +4,123 @@
   <a href="README.md">English</a> &nbsp; / &nbsp; 简体中文
 </p>
 
-# Ye-skill
+**Ye-skill** 是一款面向工程研究者的中英文论文写作技能。可以从笔记起草方法章节，依据数据改写结果段，设计科研图表，逐条回复审稿意见。支持用中文讨论逻辑，直接交付英文成稿。
 
-**面向工程科研的中英文论文写作技能。** 可以从笔记起草方法章节，重写结果段，设计论文图表，也可以逐条回复审稿意见。你可以用中文讨论逻辑，直接获得英文成稿。没有指定翻译时，稿件沿用原语言。
+<p align="center"><a href="#case">🚗 案例</a> &nbsp; · &nbsp; <a href="#try">⚡ 试写</a> &nbsp; · &nbsp; <a href="#gallery">🎨 图集</a> &nbsp; · &nbsp; <a href="#edit">✍️ 改稿</a> &nbsp; · &nbsp; <a href="#toolbox">🧰 指南</a> &nbsp; · &nbsp; <a href="#install">📦 安装</a></p>
 
-[下载技能](https://github.com/BoyaoPeng0309/Ye-skill/releases/latest/download/ye-skill.zip) &nbsp;·&nbsp; [安装](#安装) &nbsp;·&nbsp; [试写一段](#试写一段) &nbsp;·&nbsp; [写作指南](#写作指南) &nbsp;·&nbsp; [English](README.md)
+<a name="case"></a>
 
-## 试写一段
+## 🚗 邻车切入时，多看三帧有用吗？
 
-公交优先让高峰期的公交车少等了 12 秒，横向道路上的车辆却多等了 5 秒。能据此说整个路口的平均延误下降了吗？把下面的虚构案例直接发给 Codex 即可试用。
+两套端到端驾驶策略从同一场景出发。一套只看当前帧，另一套还能看到之前的三帧。**多看三帧后，哪些场景避免了碰撞，哪些场景反而发生了碰撞？**
+
+> 以下场景、计数和轨迹均为写作演示而构造，未运行仿真。
+
+![邻车切入后初始间距为 10.5 米。100 对场景中，单帧与四帧策略分别发生 12 次和 7 次碰撞。](skills/ye-skill/references/style-examples/cut-in.svg)
+
+[✎ 可编辑 SVG](skills/ye-skill/references/style-examples/cut-in.svg) &nbsp;·&nbsp; [案例说明和数据](skills/ye-skill/references/style-examples/case.md) · [下载 Ye-skill](https://github.com/BoyaoPeng0309/Ye-skill/releases/latest/download/ye-skill.zip)
+
+<a name="try"></a>
+
+## ⚡ 从几行实验笔记写出方法段
+
+安装后，将下面的指令粘贴到新会话即可试写，无需提供稿件。
 
 ```text
 $ye-skill
-请根据下列材料改写英文 Results，并用两句话回复审稿人。
-审稿人问，信号优先是否降低了整个路口所有车辆的平均延误？
+根据下列虚构笔记，各写一段英文 Methods 和 Results。
+再用中文指出一项证据不足的结论。
 
-原稿
-Our innovative signal strategy dramatically improves traffic flow.
+100 对邻车切入场景，每对共享初始场景和此前的相机观测。
+在邻车完成换道时接管自车，前车沿脚本轨迹行驶。
+两套策略分别接收当前前视 RGB 图像和最近四帧前视 RGB 图像。
+每秒决策 10 次，每次输出转向、油门和制动，执行 0.1 秒。
+根据更新后的自车位姿渲染下一帧。
+自车首次接触前车或满 2 秒时结束，恰在 2 秒接触也计入碰撞。
 
-平均延误（秒）          固定配时    公交优先
-公交车，平峰               18          18
-公交车，高峰               36          24
-横向道路车辆，平峰         11          11
-横向道路车辆，高峰         14          19
-
-缺少各组车辆数和不确定性估计。只写描述性比较，直接返回英文成稿。
+初始间距      均碰撞    仅单帧碰撞    仅四帧碰撞    均未碰撞
+小于 12 米       3          7            2           38
+至少 12 米       1          1            1           47
 ```
 
-**结果段**
+**Methods · 一次控制更新**
 
-> At peak demand, mean bus delay fell from 36 to 24 s with signal priority. Mean delay on the cross street rose from 14 to 19 s. Off-peak means were unchanged for both groups.
+> We evaluated two end-to-end policies in 100 paired cut-in scenarios. Each pair shared the same initial scene and camera history. Ego control began when the lead vehicle completed its lane change. The lead vehicle followed a scripted trajectory. At 10 Hz, each policy mapped either the latest front RGB image or the four most recent images to steering, throttle and brake commands. The simulator applied each command for 0.1 s and rendered the next image from the updated ego pose. Each run ended at first contact or after 2 s. Contacts at 2 s were included.
 
-**审稿回复**
+<a name="gallery"></a>
 
-> The intersection-wide change remains unknown because the vehicle counts needed to weight the two groups are unavailable. At peak demand, buses saved 12 s on average while cross-street vehicles waited 5 s longer.
+## 🎨 四张图，回答四个不同的问题
 
-两组车辆的平均延误各自有分母。直接把 12 秒减去 5 秒，无法反映路口的实际车流构成。更多示例见[实验与讨论](skills/ye-skill/references/results.md)。
+### 01 &nbsp; 闭环究竟闭在哪里？
 
-## 从研究设计到实验证据
+![相机图像输入策略，动作更新车辆位姿，改变下一帧渲染结果。](skills/ye-skill/references/style-examples/design.svg)
 
-### 01 &nbsp; 先画清决策发生在哪里
+[✎ 可编辑 SVG](skills/ye-skill/references/style-examples/design.svg) &nbsp;·&nbsp; [方法写作指南](skills/ye-skill/references/methods.md)
 
-![同一辆公交车在绿灯开始后第 10 秒到达，两种配时方案下的信号状态不同](skills/ye-skill/references/style-examples/design.svg)
+沿着回箭头读图。自车的转向和制动会改变下一帧看到的画面。前车始终按脚本行驶，因此这里的闭环只涉及自车。
 
-示意图中，公交车在绿灯开始后第 10 秒到达。固定配时下绿灯已结束，公交优先方案还有 3 秒绿灯。这个周期用于解释规则，前面的分组均值来自独立构造的示例数据。
+### 02 &nbsp; 两秒内，两车的间距怎样变化？
 
-[可编辑 SVG](skills/ye-skill/references/style-examples/design.svg) &nbsp;·&nbsp; [科研绘图指南](skills/ye-skill/references/figure.md)
+![同步俯视图及速度、间距曲线。单帧策略发生接触，四帧策略仍有 4.8 米间距。](skills/ye-skill/references/style-examples/rollout.svg)
 
-### 02 &nbsp; 同时呈现收益和代价
+[✎ 可编辑 SVG](skills/ye-skill/references/style-examples/rollout.svg) &nbsp;·&nbsp; [轨迹 CSV](skills/ye-skill/references/style-examples/trace.csv) · [科研绘图指南](skills/ye-skill/references/figure.md)
 
-![高峰时公交车和横向道路车辆的延误变化方向相反，平峰时两组均值不变](skills/ye-skill/references/style-examples/delay.svg)
+前车保持 8 m/s，自车初速均为 14 m/s。四帧策略在这个案例中提前 0.8 秒制动。**它是否提前 0.8 秒识别了前车？** 速度曲线无法回答这个问题。
 
-共用横轴便于比较变化方向和幅度。平峰时两种配时的均值重合。没有提供区间估计，图中只画均值。
+<details>
+<summary><strong>🧮 复算最后的 4.8 米</strong></summary>
 
-[可编辑 SVG](skills/ye-skill/references/style-examples/delay.svg) &nbsp;·&nbsp; [对照表版本](skills/ye-skill/references/style-examples/comparison.svg) &nbsp;·&nbsp; [19 种图表布局](skills/ye-skill/references/visual-style.md)
+初始接近速度为 6 m/s。前 0.2 秒间距缩短 1.2 米，接下来的 1.5 秒内接近速度线性降至零，间距又缩短了 4.5 米。剩余间距为 10.5 − 1.2 − 4.5 = 4.8 米。
 
-## 写作指南
+</details>
+
+### 03 &nbsp; 净少 5 次碰撞，只有 5 个场景发生变化吗？
+
+![8 对仅单帧碰撞，3 对仅四帧碰撞，4 对均碰撞，85 对均未碰撞。](skills/ye-skill/references/style-examples/pairs.svg)
+
+[✎ 可编辑 SVG](skills/ye-skill/references/style-examples/pairs.svg) &nbsp;·&nbsp; [配对计数 CSV](skills/ye-skill/references/style-examples/pairs.csv)
+
+**有 11 对场景的结果不同。** 其中 8 对仅单帧策略发生碰撞，另 3 对仅四帧策略发生碰撞。只写净变化，读者就看不到这 3 个反向案例。
+
+### 04 &nbsp; 差异集中在哪组场景？
+
+![间距不足 12 米组的碰撞数从 10 降至 5，另一组均为 2。](skills/ye-skill/references/style-examples/comparison.svg)
+
+[✎ 可编辑 SVG](skills/ye-skill/references/style-examples/comparison.svg) &nbsp;·&nbsp; [图表排版](skills/ye-skill/references/figures-tables.md) · [19 种图表布局](skills/ye-skill/references/visual-style.md)
+
+初始间距至少为 12 米时，两套策略各发生 2 次碰撞，但只有 1 次发生在同一场景中。12 米是预设的分组界限，现有结果无法确定效应从何处开始出现。
+
+<a name="edit"></a>
+
+## ✍️ 怎样把一句笼统的判断改成结果段
+
+**修改前**
+
+> Our four-frame model significantly improves driving safety by detecting cut-ins earlier.
+
+**修改后 · Results**
+
+> Across 100 paired cut-ins, the four-frame policy recorded 7 collisions and the one-frame policy recorded 12. The difference was confined to the 50 scenarios with initial gaps below 12 m, where the respective counts were 5 and 10. At larger gaps, both policies recorded 2 collisions. Three collisions occurred only with the four-frame policy.
+
+| 原稿措辞 | 要支撑这句话还缺什么 |
+|---|---|
+| *significantly* | 不确定性估计或适合配对设计的统计分析 |
+| *driving safety* | 更广泛的场景和安全指标，本例仅记录两秒内与脚本前车的接触 |
+| *detecting cut-ins earlier* | 跨场景且时间对齐的感知证据 |
+
+### 💬 审稿人追问
+
+> Did the four-frame policy avoid every collision observed with the single-frame policy?
+
+**回复示例**
+
+> No. Both policies collided in 4 of the 12 scenarios in which the single-frame policy collided. In 3 other scenarios, only the four-frame policy collided. The lower total therefore includes changes in both directions.
+
+[结果分析](skills/ye-skill/references/results.md) · [审稿回复](skills/ye-skill/references/response.md)
+
+<a name="toolbox"></a>
+
+## 🧰 写作指南
 
 | 手头的材料 | 可以交给 Ye-skill 的任务 |
 |---|---|
@@ -88,7 +149,21 @@ $ye-skill 用我提供的案例和总体数据设计双栏图。先说明共同�
 
 </details>
 
-## 安装
+<details>
+<summary><strong>🔍 检查闭环实验的表述</strong></summary>
+
+```text
+$ye-skill
+从观测到动作，再到下一帧，追踪一次完整更新。
+哪些交通参与者会响应自车，哪些轨迹固定？
+找出仅凭制动行为推断感知过程的句子。
+```
+
+</details>
+
+<a name="install"></a>
+
+## 📦 安装
 
 **通过 Codex 安装**　在支持技能安装的会话中发送以下请求。
 
@@ -100,6 +175,6 @@ $ye-skill 用我提供的案例和总体数据设计双栏图。先说明共同�
 
 [技能目录](skills/ye-skill)可独立使用，写作无需安装额外依赖。[Matplotlib 样式和 LaTeX 宏](skills/ye-skill/assets)按需使用。技能依据给定材料写作，实验执行和原始数据核验需另行完成。[查看验收示例](tests/README.md)。
 
-## 致谢与许可
+## 🤝 致谢与许可
 
 基于 [Mobility Manuscripts](https://github.com/alnyuan2512137-afk/Mobility-Manuscripts) 扩展，遵循 [MIT 许可](LICENSE)。本版增加中英文改稿偏好、审稿回复、案例分析、绘图样式和原创可编辑示例。演示数据均为虚构。

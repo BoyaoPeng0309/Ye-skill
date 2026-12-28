@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="464" viewBox="0 0 1200 464" role="img" aria-label="Paired collisions, with 8 one-frame-only events and 3 four-frame-only events"><title>Paired collisions, with 8 one-frame-only events and 3 four-frame-only events</title>
+<defs><style>text{font-family:Arial,Helvetica,sans-serif}.serif{font-family:Georgia,serif}.mono{font-family:Consolas,monospace;letter-spacing:1.2px}</style>
+<linearGradient id="fog" x2="0.3" y2="1"><stop stop-color="#bfdef2"/><stop offset="1" stop-color="#fff3dc"/></linearGradient>
+<linearGradient id="asphalt" x2="0.3" y2="1"><stop stop-color="#526779"/><stop offset="1" stop-color="#34495e"/></linearGradient>
+<linearGradient id="glaze" x2="0.3" y2="1"><stop stop-color="#44647a"/><stop offset="1" stop-color="#152839"/></linearGradient>
+<linearGradient id="deep" x2="0.3" y2="1"><stop stop-color="#102d41"/><stop offset="1" stop-color="#0b4451"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1200" height="464" rx="15" fill="#ffffff" />
+<text x="34" y="44" font-size="20" fill="#007c73" font-weight="700" text-anchor="start" class="mono">03</text>
+<text x="97" y="45" font-size="29" fill="#112e43" font-weight="700" text-anchor="start" class="">Which scenarios changed outcome?</text>
+<text x="1164" y="43" font-size="17" fill="#496074" font-weight="600" text-anchor="end" class="mono">ILLUSTRATIVE</text>
+<path d="M34 66L1165 66" fill="none" stroke="#dae4e9" stroke-width="2" />
+<text x="39" y="109" font-size="23" fill="#112e43" font-weight="700" text-anchor="start" class="">a   Each mark represents one pair</text>
+<text x="633" y="109" font-size="23" fill="#112e43" font-weight="700" text-anchor="start" class="">b   Paired collision counts</text>
+<path d="M602 91L602 426" fill="none" stroke="#dae4e9" stroke-width="2" />
+<rect x="44" y="134" width="22" height="22" rx="3" fill="#285eb9" />
+<rect x="75" y="134" width="22" height="22" rx="3" fill="#285eb9" />
+<rect x="106" y="134" width="22" height="22" rx="3" fill="#285eb9" />
+<rect x="137" y="134" width="22" height="22" rx="3" fill="#285eb9" />
+<rect x="168" y="134" width="22" height="22" rx="3" fill="#285eb9" />
+<rect x="199" y="134" width="22" height="22" rx="3" fill="#285eb9" />
+<rect x="230" y="134" width="22" height="22" rx="3" fill="#285eb9" />
+<rect x="261" y="134" width="22" height="22" rx="3" fill="#285eb9" />
+<circle cx="303" cy="145" r="12" fill="#007c73" />
+<circle cx="334" cy="145" r="12" fill="#007c73" />
+<circle cx="55" cy="176" r="12" fill="#007c73" />
+<path d="M74 176l12 -12 12 12 -12 12Z" fill="#b64631" stroke="none" stroke-width="0" />
+<path d="M105 176l12 -12 12 12 -12 12Z" fill="#b64631" stroke="none" stroke-width="0" />
+<path d="M136 176l12 -12 12 12 -12 12Z" fill="#b64631" stroke="none" stroke-width="0" />
+<path d="M167 176l12 -12 12 12 -12 12Z" fill="#b64631" stroke="none" stroke-width="0" />
+<circle cx="210" cy="176" r="10" fill="#dae4e9" />
+<circle cx="241" cy="176" r="10" fill="#dae4e9" />
+<circle cx="272" cy="176" r="10" fill="#dae4e9" />
+<circle cx="303" cy="176" r="10" fill="#dae4e9" />
+<circle cx="334" cy="176" r="10" fill="#dae4e9" />
+<circle cx="55" cy="207" r="10" fill="#dae4e9" />
+<circle cx="86" cy="207" r="10" fill="#dae4e9" />
+<circle cx="117" cy="207" r="10" fill="#dae4e9" />
+<circle cx="148" cy="207" r="10" fill="#dae4e9" />
+<circle cx="179" cy="207" r="10" fill="#dae4e9" />
+<circle cx="210" cy="207" r="10" fill="#dae4e9" />
+<circle cx="241" cy="207" r="10" fill="#dae4e9" />
+<circle cx="272" cy="207" r="10" fill="#dae4e9" />
+<circle cx="303" cy="207" r="10" fill="#dae4e9" />
+<circle cx="334" cy="207" r="10" fill="#dae4e9" />
+<circle cx="55" cy="238" r="10" fill="#dae4e9" />
+<circle cx="86" cy="238" r="10" fill="#dae4e9" />
+<circle cx="117" cy="238" r="10" fill="#dae4e9" />
+<circle cx="148" cy="238" r="10" fill="#dae4e9" />
+<circle cx="179" cy="238" r="10" fill="#dae4e9" />
+<circle cx="210" cy="238" r="10" fill="#dae4e9" />
+<circle cx="241" cy="238" r="10" fill="#dae4e9" />
+<circle cx="272" cy="238" r="10" fill="#dae4e9" />
+<circle cx="303" cy="238" r="10" fill="#dae4e9" />
+<circle cx="334" cy="238" r="10" fill="#dae4e9" />
+<circle cx="55" cy="269" r="10" fill="#dae4e9" />
+<circle cx="86" cy="269" r="10" fill="#dae4e9" />
+<circle cx="117" cy="269" r="10" fill="#dae4e9" />
+<circle cx="148" cy="269" r="10" fill="#dae4e9" />
+<circle cx="179" cy="269" r="10" fill="#dae4e9" />
+<circle cx="210" cy="269" r="10" fill="#dae4e9" />
+<circle cx="241" cy="269" r="10" fill="#dae4e9" />
+<circle cx="272" cy="269" r="10" fill="#dae4e9" />
+<circle cx="303" cy="269" r="10" fill="#dae4e9" />
+<circle cx="334" cy="269" r="10" fill="#dae4e9" />
+<circle cx="55" cy="300" r="10" fill="#dae4e9" />
+<circle cx="86" cy="300" r="10" fill="#dae4e9" />
+<circle cx="117" cy="300" r="10" fill="#dae4e9" />
+<circle cx="148" cy="300" r="10" fill="#dae4e9" />
+<circle cx="179" cy="300" r="10" fill="#dae4e9" />
+<circle cx="210" cy="300" r="10" fill="#dae4e9" />
+<circle cx="241" cy="300" r="10" fill="#dae4e9" />
+<circle cx="272" cy="300" r="10" fill="#dae4e9" />
+<circle cx="303" cy="300" r="10" fill="#dae4e9" />
+<circle cx="334" cy="300" r="10" fill="#dae4e9" />
+<circle cx="55" cy="331" r="10" fill="#dae4e9" />
+<circle cx="86" cy="331" r="10" fill="#dae4e9" />
+<circle cx="117" cy="331" r="10" fill="#dae4e9" />
+<circle cx="148" cy="331" r="10" fill="#dae4e9" />
+<circle cx="179" cy="331" r="10" fill="#dae4e9" />
+<circle cx="210" cy="331" r="10" fill="#dae4e9" />
+<circle cx="241" cy="331" r="10" fill="#dae4e9" />
+<circle cx="272" cy="331" r="10" fill="#dae4e9" />
+<circle cx="303" cy="331" r="10" fill="#dae4e9" />
+<circle cx="334" cy="331" r="10" fill="#dae4e9" />
+<circle cx="55" cy="362" r="10" fill="#dae4e9" />
+<circle cx="86" cy="362" r="10" fill="#dae4e9" />
+<circle cx="117" cy="362" r="10" fill="#dae4e9" />
+<circle cx="148" cy="362" r="10" fill="#dae4e9" />
+<circle cx="179" cy="362" r="10" fill="#dae4e9" />
+<circle cx="210" cy="362" r="10" fill="#dae4e9" />
+<circle cx="241" cy="362" r="10" fill="#dae4e9" />
+<circle cx="272" cy="362" r="10" fill="#dae4e9" />
+<circle cx="303" cy="362" r="10" fill="#dae4e9" />
+<circle cx="334" cy="362" r="10" fill="#dae4e9" />
+<circle cx="55" cy="393" r="10" fill="#dae4e9" />
+<circle cx="86" cy="393" r="10" fill="#dae4e9" />
+<circle cx="117" cy="393" r="10" fill="#dae4e9" />
+<circle cx="148" cy="393" r="10" fill="#dae4e9" />
+<circle cx="179" cy="393" r="10" fill="#dae4e9" />
+<circle cx="210" cy="393" r="10" fill="#dae4e9" />
+<circle cx="241" cy="393" r="10" fill="#dae4e9" />
+<circle cx="272" cy="393" r="10" fill="#dae4e9" />
+<circle cx="303" cy="393" r="10" fill="#dae4e9" />
+<circle cx="334" cy="393" r="10" fill="#dae4e9" />
+<circle cx="55" cy="424" r="10" fill="#dae4e9" />
+<circle cx="86" cy="424" r="10" fill="#dae4e9" />
+<circle cx="117" cy="424" r="10" fill="#dae4e9" />
+<circle cx="148" cy="424" r="10" fill="#dae4e9" />
+<circle cx="179" cy="424" r="10" fill="#dae4e9" />
+<circle cx="210" cy="424" r="10" fill="#dae4e9" />
+<circle cx="241" cy="424" r="10" fill="#dae4e9" />
+<circle cx="272" cy="424" r="10" fill="#dae4e9" />
+<circle cx="303" cy="424" r="10" fill="#dae4e9" />
+<circle cx="334" cy="424" r="10" fill="#dae4e9" />
+<text x="376" y="168" font-size="30" fill="#285eb9" font-weight="700" text-anchor="start" class="">8</text>
+<text x="376" y="196" font-size="21" fill="#112e43" font-weight="400" text-anchor="start" class="">One frame only</text>
+<text x="376" y="244" font-size="30" fill="#007c73" font-weight="700" text-anchor="start" class="">3</text>
+<text x="376" y="272" font-size="21" fill="#112e43" font-weight="400" text-anchor="start" class="">Four frames only</text>
+<text x="376" y="320" font-size="30" fill="#b64631" font-weight="700" text-anchor="start" class="">4</text>
+<text x="376" y="348" font-size="21" fill="#112e43" font-weight="400" text-anchor="start" class="">Both policies</text>
+<text x="376" y="396" font-size="30" fill="#496074" font-weight="700" text-anchor="start" class="">85</text>
+<text x="376" y="424" font-size="21" fill="#112e43" font-weight="400" text-anchor="start" class="">Neither policy</text>
+<text x="935" y="155" font-size="22" fill="#007c73" font-weight="700" text-anchor="middle" class="">Four frames</text>
+<text x="847" y="193" font-size="21" fill="#112e43" font-weight="600" text-anchor="middle" class="">Contact</text>
+<text x="738" y="252" font-size="21" fill="#112e43" font-weight="600" text-anchor="end" class="">Contact</text>
+<text x="1029" y="193" font-size="21" fill="#112e43" font-weight="600" text-anchor="middle" class="">Clear</text>
+<text x="738" y="337" font-size="21" fill="#112e43" font-weight="600" text-anchor="end" class="">Clear</text>
+<g transform="translate(650 286) rotate(-90)" >
+<text x="0" y="0" font-size="22" fill="#285eb9" font-weight="700" text-anchor="middle" class="">One frame</text>
+</g>
+<rect x="758" y="207" width="176" height="79" rx="6" fill="#faeae5" />
+<text x="846" y="258" font-size="35" fill="#b64631" font-weight="700" text-anchor="middle" class="">4</text>
+<rect x="940" y="207" width="176" height="79" rx="6" fill="#e6eefb" />
+<text x="1028" y="258" font-size="35" fill="#285eb9" font-weight="700" text-anchor="middle" class="">8</text>
+<rect x="758" y="292" width="176" height="79" rx="6" fill="#dcf3ec" />
+<text x="846" y="343" font-size="35" fill="#007c73" font-weight="700" text-anchor="middle" class="">3</text>
+<rect x="940" y="292" width="176" height="79" rx="6" fill="#f2f7fa" />
+<text x="1028" y="343" font-size="35" fill="#496074" font-weight="700" text-anchor="middle" class="">85</text>
+<text x="935" y="412" font-size="24" fill="#112e43" font-weight="700" text-anchor="middle" class="">11 of 100 pairs differ</text>
+</svg>

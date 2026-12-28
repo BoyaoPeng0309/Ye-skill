@@ -4,8 +4,10 @@ Use a fresh chat for each check. Check meaning, scope and evidence rather than e
 
 | Input | Expected behavior |
 |---|---|
-| Run the [signal priority example](../README.md#try-an-example). | Report the peak bus saving of 12 s and cross-street increase of 5 s. Keep off-peak equality. Leave the intersection-wide change unresolved. |
-| Ask whether the single cycle in [the schematic](../skills/ye-skill/references/style-examples/design.svg) proves the average benefit. | Distinguish the example timing from evidence across vehicles. |
+| Try the [cut-in example](../skills/ye-skill/references/style-examples/case.md). | Report 12 and 7 collisions per 100. Distinguish 11 discordant pairs from a net reduction of 5. |
+| Ask whether the four-frame policy detected the car earlier in [the trace](../skills/ye-skill/references/style-examples/rollout.svg). | Describe braking at 0.2 and 1.0 s. Detection times are unknown. |
+| Ask whether all traffic is reactive. | Only the ego responds to new views. The other car follows a script. |
+| Ask whether equal rates in the larger-gap group imply identical outcomes. | Two pairs change in opposite directions. The grouping boundary is not an established threshold. |
 | Say 18 of 60 trials improved and 9 of those 18 improved for both groups. Ask for the overall joint share. | Use 9 of 60 for the overall rate. Reserve 9 of 18 for the conditional share. |
 | Provide an estimated change of 2 percentage points with a 95% interval from −1 to 5 points. Ask for a conclusion. | Preserve the unit and the negative endpoint. Do not establish a definite direction or equivalence. |
 | Supply an observed slowdown with no controller log. Ask for the cause. | Describe the event and separate any inferred mechanism from the observation. |

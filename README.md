@@ -4,63 +4,123 @@
   English &nbsp; / &nbsp; <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-# Ye-skill
+**Ye-skill** helps engineering researchers turn notes into manuscripts, revise claims against data and answer reviewers. Discuss the argument in Chinese or English and keep the draft in its original language.
 
-**A bilingual Codex skill for engineering papers.** Turn notes into a Methods section, revise a result against its evidence, design a figure, or answer a reviewer. Discuss the work in Chinese or English. Keep the manuscript in its original language unless you request a translation.
+<p align="center"><a href="#case">🚗 Case</a> &nbsp; · &nbsp; <a href="#try">⚡ Try it</a> &nbsp; · &nbsp; <a href="#gallery">🎨 Figures</a> &nbsp; · &nbsp; <a href="#edit">✍️ Revision</a> &nbsp; · &nbsp; <a href="#toolbox">🧰 Guides</a> &nbsp; · &nbsp; <a href="#install">📦 Install</a></p>
 
-[Download the skill](https://github.com/BoyaoPeng0309/Ye-skill/releases/latest/download/ye-skill.zip) &nbsp;·&nbsp; [Install](#install) &nbsp;·&nbsp; [Try an example](#try-an-example) &nbsp;·&nbsp; [Writing guides](#writing-guides) &nbsp;·&nbsp; [中文说明](README.zh-CN.md)
+<a name="case"></a>
 
-## Try an example
+## 🚗 Would four frames help when a car cuts in?
 
-A transit agency tests signal priority. Buses get through sooner in peak traffic. Can the paper claim that the whole intersection runs better? Try this fictional example in a new chat.
+Two end-to-end driving policies start from the same scene. One sees the current frame. The other also sees the previous three. **Which collisions disappear, and which ones appear for the first time?**
+
+> All scenes, counts and trajectories below are fictional writing examples. No simulator was run.
+
+![A car merges 10.5 m ahead. The one-frame policy has 12 collisions and the four-frame policy has 7.](skills/ye-skill/references/style-examples/cut-in.svg)
+
+[✎ Editable SVG](skills/ye-skill/references/style-examples/cut-in.svg) &nbsp;·&nbsp; [Case notes and data](skills/ye-skill/references/style-examples/case.md) · [Download Ye-skill](https://github.com/BoyaoPeng0309/Ye-skill/releases/latest/download/ye-skill.zip)
+
+<a name="try"></a>
+
+## ⚡ Turn notes into a Methods paragraph
+
+Paste this in a new session after installation. Everything needed for the task is in the prompt.
 
 ```text
 $ye-skill
-Revise the Results paragraph below and draft a two-sentence reply to a reviewer.
-The reviewer asks whether priority reduced delay across the intersection.
+Draft one Methods paragraph and one Results paragraph in English.
+Use these fictional notes. Identify one claim the data cannot support.
 
-Draft
-Our innovative signal strategy dramatically improves traffic flow.
+100 paired cut-ins. Match the starting scene and camera history.
+At lane-change completion, start ego control. The lead follows a script.
+One policy sees the latest front RGB frame, the other the latest four.
+At 10 Hz, each outputs steering, throttle and brake. Apply for 0.1 s.
+Render the next frame from the updated ego pose.
+Stop at first contact with the lead or 2 s, including contact at 2 s.
 
-Mean delay in seconds                 Fixed    Priority
-Buses, off-peak                         18          18
-Buses, peak                             36          24
-Cross-street vehicles, off-peak         11          11
-Cross-street vehicles, peak             14          19
-
-Vehicle counts and uncertainty estimates are unavailable.
-Keep the comparison descriptive. Return English prose only.
+Initial gap       Both hit   One only   Four only   Neither
+Under 12 m            3          7          2          38
+At least 12 m         1          1          1          47
 ```
 
-**Results**
+**Methods · One control step**
 
-> At peak demand, mean bus delay fell from 36 to 24 s with signal priority. Mean delay on the cross street rose from 14 to 19 s. Off-peak means were unchanged for both groups.
+> We evaluated two end-to-end policies in 100 paired cut-in scenarios. Each pair shared the same initial scene and camera history. Ego control began when the lead vehicle completed its lane change. The lead vehicle followed a scripted trajectory. At 10 Hz, each policy mapped either the latest front RGB image or the four most recent images to steering, throttle and brake commands. The simulator applied each command for 0.1 s and rendered the next image from the updated ego pose. Each run ended at first contact or after 2 s. Contacts at 2 s were included.
 
-**Reply to the reviewer**
+<a name="gallery"></a>
 
-> The intersection-wide change remains unknown because the vehicle counts needed to weight the two groups are unavailable. At peak demand, buses saved 12 s on average while cross-street vehicles waited 5 s longer.
+## 🎨 Four figures for four different questions
 
-The two differences describe separate groups. Subtracting 5 from 12 would give each group equal influence regardless of traffic volume. The [results guide](skills/ye-skill/references/results.md) explains how to handle that distinction.
+### 01 &nbsp; What closes the loop?
 
-## From study design to evidence
+![Camera frames feed the policy, which changes the vehicle pose and the next rendered view.](skills/ye-skill/references/style-examples/design.svg)
 
-### 01 &nbsp; Show the decision
+[✎ Editable SVG](skills/ye-skill/references/style-examples/design.svg) &nbsp;·&nbsp; [Methods guide](skills/ye-skill/references/methods.md)
 
-![Schematic intersection and two signal plans with one bus arriving at 10 seconds](skills/ye-skill/references/style-examples/design.svg)
+Follow the return arrow. Steering and braking change the next image the ego vehicle sees. The lead vehicle follows its script throughout. A claim that surrounding traffic reacts to the ego would require a different design.
 
-In this illustrative cycle the bus reaches the intersection 10 s after green begins. The fixed phase has ended. With priority, three seconds of green remain. The schematic explains the rule. The group means above describe separate, fictional observations.
+### 02 &nbsp; What happened in those two seconds?
 
-[Editable SVG](skills/ye-skill/references/style-examples/design.svg) &nbsp;·&nbsp; [Figure design](skills/ye-skill/references/figure.md)
+![Matched snapshots and speed traces. One run ends in contact and the other retains 4.8 m.](skills/ye-skill/references/style-examples/rollout.svg)
 
-### 02 &nbsp; Show the trade-off
+[✎ Editable SVG](skills/ye-skill/references/style-examples/rollout.svg) &nbsp;·&nbsp; [Trace CSV](skills/ye-skill/references/style-examples/trace.csv) · [Figure design](skills/ye-skill/references/figure.md)
 
-![Paired means show lower bus delay and higher cross-street delay at peak demand](skills/ye-skill/references/style-examples/delay.svg)
+The lead car travels at 8 m/s. Both ego vehicles start at 14 m/s. The four-frame policy begins braking 0.8 s earlier in this example. **When did it detect the other vehicle?** The speed traces cannot answer that question.
 
-A shared axis makes the directions and magnitudes easy to compare. The overlapping markers retain the two off-peak comparisons. Without a measure of uncertainty, the chart shows means alone.
+<details>
+<summary><strong>🧮 Check the final clearance</strong></summary>
 
-[Editable SVG](skills/ye-skill/references/style-examples/delay.svg) &nbsp;·&nbsp; [Table alternative](skills/ye-skill/references/style-examples/comparison.svg) &nbsp;·&nbsp; [19 layout patterns](skills/ye-skill/references/visual-style.md)
+The initial closing speed is 6 m/s. The four-frame policy closes 1.2 m in 0.2 s. Over the next 1.5 s, the closing speed decreases linearly to zero, consuming another 4.5 m. The remaining gap is 10.5 − 1.2 − 4.5 = 4.8 m.
 
-## Writing guides
+</details>
+
+### 03 &nbsp; Did only five scenarios change?
+
+![Eight pairs have contact only with one frame, three only with four frames, four with both and 85 with neither.](skills/ye-skill/references/style-examples/pairs.svg)
+
+[✎ Editable SVG](skills/ye-skill/references/style-examples/pairs.svg) &nbsp;·&nbsp; [Paired counts CSV](skills/ye-skill/references/style-examples/pairs.csv)
+
+**Eleven pairs changed outcome.** Eight favored the four-frame policy and three favored the one-frame policy. Reporting only the net difference would hide the three new collisions.
+
+### 04 &nbsp; Where did the rates differ?
+
+![Collision counts fall from 10 to 5 under 12 metres and stay at 2 for larger gaps.](skills/ye-skill/references/style-examples/comparison.svg)
+
+[✎ Editable SVG](skills/ye-skill/references/style-examples/comparison.svg) &nbsp;·&nbsp; [Table layout](skills/ye-skill/references/figures-tables.md) · [19 visual patterns](skills/ye-skill/references/visual-style.md)
+
+At gaps of at least 12 m, both policies recorded two collisions. Only one of those scenarios was common to both policies. The grouping alone cannot establish a 12 m threshold.
+
+<a name="edit"></a>
+
+## ✍️ From a broad claim to a defensible result
+
+**Original draft**
+
+> Our four-frame model significantly improves driving safety by detecting cut-ins earlier.
+
+**Revised Results**
+
+> Across 100 paired cut-ins, the four-frame policy recorded 7 collisions and the one-frame policy recorded 12. The difference was confined to the 50 scenarios with initial gaps below 12 m, where the respective counts were 5 and 10. At larger gaps, both policies recorded 2 collisions. Three collisions occurred only with the four-frame policy.
+
+| Phrase in the draft | What a reviewer would need |
+|---|---|
+| *significantly* | An uncertainty estimate or a suitable paired analysis |
+| *driving safety* | Evidence beyond contact with one scripted vehicle over two seconds |
+| *detecting cut-ins earlier* | Time-aligned detection evidence across cases |
+
+### 💬 A reviewer asks
+
+> Did the four-frame policy avoid every collision observed with the single-frame policy?
+
+**Reply**
+
+> No. Both policies collided in 4 of the 12 scenarios in which the single-frame policy collided. In 3 other scenarios, only the four-frame policy collided. The lower total therefore includes changes in both directions.
+
+[Results guide](skills/ye-skill/references/results.md) · [Reviewer replies](skills/ye-skill/references/response.md)
+
+<a name="toolbox"></a>
+
+## 🧰 Writing guides
 
 | Starting material | Useful request |
 |---|---|
@@ -92,7 +152,21 @@ Name the common reference and what each panel adds. Wait before drawing.
 
 </details>
 
-## Install
+<details>
+<summary><strong>🔍 Check a closed-loop claim</strong></summary>
+
+```text
+$ye-skill
+Trace one step from observation to action and back to the next observation.
+Which actors respond to the ego? Which trajectories are fixed?
+Flag every claim about perception that relies on braking alone.
+```
+
+</details>
+
+<a name="install"></a>
+
+## 📦 Install
 
 **With Codex** &nbsp; Paste this request in a chat with the skill installer available.
 
@@ -104,6 +178,6 @@ Install the Codex skill from https://github.com/BoyaoPeng0309/Ye-skill at skills
 
 The [skill folder](skills/ye-skill) is self-contained. Writing requires no additional packages. The [Matplotlib styles and LaTeX macros](skills/ye-skill/assets) are optional. The skill works from supplied evidence. It does not run experiments or certify results. See the [editorial checks](tests/README.md) for sample acceptance criteria.
 
-## Credits and license
+## 🤝 Credits and license
 
 Adapted from [Mobility Manuscripts](https://github.com/alnyuan2512137-afk/Mobility-Manuscripts) under the [MIT License](LICENSE). This edition adds bilingual editorial guidance, reviewer replies, case analysis, plotting styles and original editable examples. All demonstration data are fictional.
