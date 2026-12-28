@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 396" width="1280" height="396" role="img" aria-labelledby="title desc">
+<title id="title">Ye-skill · Engineering manuscripts</title>
+<desc id="desc">A stack of illustrated journal pages. A line follows the observations and a handwritten stroke underlines the title.</desc>
+<defs>
+ <linearGradient id="sky" x2="1" y2=".25"><stop stop-color="#0b2033"/><stop offset=".57" stop-color="#103547"/><stop offset="1" stop-color="#164954"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 0h28v28" fill="none" stroke="#c5dbda" stroke-width="1" opacity=".24"/></pattern>
+ <linearGradient id="paper" x2=".9" y2="1"><stop stop-color="#fffef5"/><stop offset="1" stop-color="#e5f2ee"/></linearGradient>
+ <style>
+ .mono{font:600 15px 'Courier New',monospace;letter-spacing:3px}
+ .serif{font-family:Georgia,'Times New Roman',serif}
+ .float{animation:lift 8s ease-in-out infinite}
+ .pencil{animation:pen 8s ease-in-out infinite}
+ .trace{animation:ink 8s ease-in-out infinite}
+ .active{animation:halo 8s ease-in-out infinite}
+ @keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+ @keyframes pen{0%,8%{stroke-dashoffset:400}30%,87%{stroke-dashoffset:0}100%{stroke-dashoffset:-400}}
+ @keyframes ink{0%,23%{stroke-dashoffset:280}58%,88%{stroke-dashoffset:0}100%{stroke-dashoffset:-280}}
+ @keyframes halo{0%,51%,90%,100%{opacity:0}62%,78%{opacity:.95}}
+ @media (prefers-reduced-motion:reduce){.float,.trace,.pencil,.active{animation:none}}
+ </style>
+</defs>
+<rect width="1280" height="396" rx="18" fill="url(#sky)"/>
+<g fill="none" stroke="#87c7bf" stroke-width="1.1" opacity=".2"><path d="M465 435 C604 336 565 164 874 132 S1175 381 1330 128"/>
+<path d="M473 435 C611 330 573 160 884 126 S1181 372 1330 121"/>
+<path d="M481 435 C618 324 581 156 894 120 S1187 363 1330 114"/>
+<path d="M489 435 C625 318 589 152 904 114 S1193 354 1330 107"/>
+<path d="M497 435 C632 312 597 148 914 108 S1199 345 1330 100"/>
+<path d="M505 435 C639 306 605 144 924 102 S1205 336 1330 93"/>
+<path d="M513 435 C646 300 613 140 934 96 S1211 327 1330 86"/>
+<path d="M521 435 C653 294 621 136 944 90 S1217 318 1330 79"/>
+<path d="M529 435 C660 288 629 132 954 84 S1223 309 1330 72"/>
+<path d="M537 435 C667 282 637 128 964 78 S1229 300 1330 65"/>
+<path d="M545 435 C674 276 645 124 974 72 S1235 291 1330 58"/>
+<path d="M553 435 C681 270 653 120 984 66 S1241 282 1330 51"/>
+<path d="M561 435 C688 264 661 116 994 60 S1247 273 1330 44"/>
+<path d="M569 435 C695 258 669 112 1004 54 S1253 264 1330 37"/>
+<path d="M577 435 C702 252 677 108 1014 48 S1259 255 1330 30"/>
+<path d="M585 435 C709 246 685 104 1024 42 S1265 246 1330 23"/>
+<path d="M593 435 C716 240 693 100 1034 36 S1271 237 1330 16"/>
+<path d="M601 435 C723 234 701 96 1044 30 S1277 228 1330 9"/>
+<path d="M609 435 C730 228 709 92 1054 24 S1283 219 1330 2"/>
+<path d="M617 435 C737 222 717 88 1064 18 S1289 210 1330 -5"/>
+<path d="M625 435 C744 216 725 84 1074 12 S1295 201 1330 -12"/>
+<path d="M633 435 C751 210 733 80 1084 6 S1301 192 1330 -19"/>
+<path d="M641 435 C758 204 741 76 1094 0 S1307 183 1330 -26"/>
+<path d="M649 435 C765 198 749 72 1104 -6 S1313 174 1330 -33"/></g>
+<g transform="translate(67 53)">
+ <path fill="none" stroke="#8be1cd" stroke-width="2.4" d="m0 8 16-8 16 8-16 8zM0 14l16 8 16-8M0 20l16 8 16-8"/>
+ <text x="49" y="20" class="mono" fill="#a4e5d8">RESEARCH WRITING</text>
+ <path d="M280 14h44" stroke="#76a1a6"/>
+ <text x="343" y="20" class="mono" fill="#e0edeb">CODEX</text>
+</g>
+<text class="serif" x="58" y="222" font-size="152" letter-spacing="-7" fill="#fffdf2">Ye-skill</text>
+<path d="M73 249 Q207 232 435 239" fill="none" stroke="#85d7c7" stroke-width="1.5" opacity=".45"/>
+<path class="pencil" stroke-dasharray="400" d="M73 249 Q207 232 435 239" fill="none" stroke="#f6b77a" stroke-width="5" stroke-linecap="round"/>
+<text x="69" y="302" fill="#eff9f6" font-family="Arial,sans-serif" font-size="30">What do the results support?</text>
+<text x="70" y="349" class="mono" fill="#9ccdc7" style="letter-spacing:2px">MANUSCRIPTS  /  FIGURES  /  REPLIES</text>
+<g transform="translate(739 111) skewY(-9) skewX(12)">
+ <rect x="14" y="32" width="363" height="255" rx="6" fill="#091f31" opacity=".45"/>
+ <rect x="17" y="26" width="363" height="255" rx="6" fill="#39717a" stroke="#95c8be" stroke-width="1.1"/>
+ <rect x="9" y="13" width="363" height="255" rx="6" fill="#8abeaf" stroke="#caece5"/>
+ <g class="float">
+ <rect width="363" height="255" rx="6" fill="url(#paper)"/>
+ <g stroke="#2b525c"><path d="M26 30h311" stroke-width="1.3"/><path d="M26 49h191M26 61h117" stroke-width="6"/></g>
+ <text x="335" y="22" font-family="Georgia,serif" font-size="13" fill="#335963" text-anchor="end">Fig. 1</text>
+ <rect x="26" y="83" width="210" height="113" fill="#d7e9e5"/><rect x="26" y="83" width="210" height="113" fill="url(#grid)"/>
+ <g stroke="#a9c7c2" fill="none"><path d="M26 110h210M26 138h210M26 166h210"/></g>
+ <g stroke="#839da4" stroke-width="2" fill="none" stroke-dasharray="6 5"><path d="m41 162 35-10 38-6 32 4 31-12 44 8"/></g>
+ <path d="M41 178 76 145 114 153 146 118 177 129 221 97" stroke="#bad6cf" fill="none" stroke-width="4"/>
+ <path class="trace" d="M41 178 76 145 114 153 146 118 177 129 221 97" stroke="#007e78" fill="none" stroke-dasharray="280" stroke-width="4" stroke-linejoin="round"/>
+ <g stroke="#fff" stroke-width="1.8" fill="#007e78"><circle cx="41" cy="178" r="5"/><circle cx="76" cy="145" r="5"/><circle cx="114" cy="153" r="5"/><circle cx="146" cy="118" r="5"/><circle cx="177" cy="129" r="5"/><circle cx="221" cy="97" r="6" fill="#dd7543"/></g>
+ <circle class="active" cx="221" cy="97" r="13" fill="none" stroke="#dd7543" stroke-width="2"/>
+ <g fill="none" stroke-width="3.5" stroke="#99b4b2"><path d="M253 89h82M253 100h82M253 111h69M253 122h77M253 133h57M253 159h82M253 170h79M253 181h82M253 192h42M26 215h310M26 226h202"/></g>
+ <path d="M251 119h82" stroke="#fac585" opacity=".67" stroke-width="10"/>
+ <path d="M336 110l9 1v17l-9 1" stroke="#c7643b" stroke-width="2" fill="none"/>
+ </g>
+</g>
+<g fill="none" stroke="#9cd4c8" stroke-width="1.5"><path d="M673 102h18m-9-9v18M1170 323h18m-9-9v18M1154 49h18m-9-9v18"/></g>
+</svg>

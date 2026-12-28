@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 355" width="1120" height="355" role="img" aria-label="Illustrative signal plans for one bus arrival">
+<title>Illustrative signal plans for one bus arrival</title><style>text{font:20px Arial,sans-serif;fill:#183447}.h{font-weight:700;font-size:23px}.s{font-size:17px;fill:#496371}.k{font:700 16px 'Courier New',monospace;letter-spacing:1px;fill:#11736d}.dark{fill:#183447}.white{fill:white;font-weight:bold}.t{fill:#04736f}.o{fill:#ac531e}</style>
+<rect width="1120" height="355" rx="14" fill="#f6f9f9"/>
+<text x="32" y="38" class="k" text-anchor="start">A   /   ONE APPROACH</text><text x="494" y="38" class="k" text-anchor="start">B   /   SAME ARRIVAL, TWO SIGNAL PLANS</text>
+<g transform="translate(32 61)"><rect width="417" height="264" rx="6" fill="#dfebe7"/>
+<path d="M0 132h417M262 0v264" stroke="#bbcbcf" stroke-width="106"/>
+<path d="M0 132h204M320 132h97M262 0v75M262 189v75" stroke="white" stroke-width="3" stroke-dasharray="13 10"/>
+<path d="M204 137v44M266 74h45" stroke="#fff" stroke-width="6"/>
+<path d="M76 158h280m-17-10 17 10-17 10" stroke="#007d77" stroke-width="4" fill="none"/>
+<path d="M286 18v108m-10-15 10 15 10-15" stroke="#b66129" stroke-width="4" fill="none"/>
+<g transform="translate(50 140)"><rect width="97" height="36" rx="7" fill="#006b65" stroke="white" stroke-width="2"/><rect x="79" y="5" width="10" height="26" fill="#b3e6d9" rx="2"/><rect x="10" y="8" width="49" height="20" fill="#53a598" rx="3"/></g>
+<rect x="271" y="17" width="30" height="51" rx="8" fill="#ba622c" stroke="#fff" stroke-width="2"/><rect x="276" y="48" width="20" height="9" rx="2" fill="#ffe1c2"/>
+<text x="19" y="223" class="t" text-anchor="start">Bus approach</text><text x="185" y="43" class="o" text-anchor="end">Cross street</text>
+<path d="M98 181v21M194 37h62" stroke="#647982" stroke-width="1.5"/>
+</g>
+<text x="494" y="86" class="h" text-anchor="start">Fixed timing</text><text x="494" y="195" class="h" text-anchor="start">Bus priority</text>
+<rect x="495" y="101" width="580" height="43" rx="4" fill="#d8e2e6"/><rect x="495" y="101" width="232" height="43" rx="4" fill="#087871"/>
+<rect x="495" y="210" width="580" height="43" rx="4" fill="#d8e2e6"/><rect x="495" y="210" width="377" height="43" rx="4" fill="#087871"/>
+<text x="511" y="129" class="white" text-anchor="start">Green until 8 s</text><text x="511" y="238" class="white" text-anchor="start">Green until 13 s</text>
+<text x="1047" y="129" class="dark" text-anchor="end">Stop</text><text x="1047" y="238" class="dark" text-anchor="end">Stop</text>
+<path d="M785 76v190" stroke="#162c3a" stroke-width="2.5" stroke-dasharray="6 4"/><circle cx="785" cy="76" r="5" fill="#142c3c"/>
+<text x="798" y="82" class="s" text-anchor="start">Bus arrives at 10 s</text>
+<text x="495" y="286" class="s" text-anchor="middle">0</text><text x="640" y="286" class="s" text-anchor="middle">5</text><text x="785" y="286" class="s" text-anchor="middle">10</text><text x="930" y="286" class="s" text-anchor="middle">15</text><text x="1075" y="286" class="s" text-anchor="middle">20</text>
+<text x="785" y="325" class="s" text-anchor="middle">Time from the start of green (s)</text>
+</svg>

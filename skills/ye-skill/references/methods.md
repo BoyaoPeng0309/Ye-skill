@@ -1,0 +1,110 @@
+# Writing the Methods section
+
+Use this guide to plan a chapter, draft a subsection, or repair a missing explanation. For an equation-only edit, go straight to [Equations and notation](#equations-and-notation). Respect headings the author has locked. In a structural rewrite, merge sections whose questions and outputs duplicate each other.
+
+## Build the chapter from the research question
+
+Start with the comparison or decision the paper needs to make possible. Work backward from the experiment: what must the method produce, what information is available when it produces it, and what must stay the same across conditions? Then write forward, in the order a reader needs those answers.
+
+For a planning request, offer a compact outline. Give each subsection a **reader question**, the **operation or definition** that answers it, and the **output** used next. Add a figure or equation only where it resolves a specific difficulty. Identify any missing fact that would change the outline. For a prose request, use this reasoning privately.
+
+Choose a structure that fits the contribution:
+
+- **Learned model:** task and representation → encoding and fusion → prediction or generation → training and inference. Explain an interaction where it changes a representation, even if its training loss appears later.
+- **Decision and control:** available options → selection → optimization of the selected option → execution and feedback. Separate selection from optimization when they decide different things or run at different times.
+- **Evaluation framework:** test question and unit of comparison → construction of test conditions → interfaces and execution → observations used for comparison. State what is shared, what differs, and what may evolve independently. Leave dataset counts and measured outcomes to Experiments.
+
+Combine these patterns when the paper does. A new subsection is useful when the **question changes**. A change of software component alone rarely warrants one. Give parallel branches a common starting point and say where they meet. A baseline that bypasses a stage should remain visible in the prose and figure.
+
+### Worked outline: a controller that uses a learned predictor
+
+The following fictional paper asks when adapting transmit power helps deliver a packet before a deadline. A relay and channel are selected once per packet. Power can change between transmission attempts.
+
+| Subsection | Question to answer | What the next part receives |
+|---|---|---|
+| A. Problem formulation | What is observed, what can be chosen, and what counts as timely delivery? | A packet deadline, available links and admissible decisions. |
+| B. Link prediction | What can be estimated before a transmission? | Predicted delay and energy for each relay–channel pair at a reference power. |
+| C. Relay and channel selection | Which combinations are feasible, and how are they compared? | One pair for the packet, not two independent rankings. |
+| D. Power allocation | With that pair fixed, which power is used for the next attempt? | A feasible transmit power for that attempt. |
+| E. Feedback and termination | What happens after success, failure, or expiry? | A delivery outcome or updated information for another attempt. |
+
+Compare the outline with the intended evidence. If the predictor is shared by both controllers, explain it once. If only power adaptation differs, the reader needs to see exactly where that distinction enters. The task does not call for a claim that the predictor itself improves delivery.
+
+## Write the parts in order
+
+Give each substantive subsection a clear opening: name the decision or missing information left by the previous step. Explain the operation that resolves it. End with what is now available to the next step, if that connection is not already obvious. For a simple operation this may take only two sentences. Reserve a separate paragraph for a mechanism a reader could otherwise implement in two different ways.
+
+### Lead-in and problem formulation
+
+Between a section title and its first subsection, use a short lead-in that identifies the task and what the reader will obtain. Apply this across chapters unless the venue prescribes a different structure. Use “This section” for the role of the text. Introduce the operation before referring to its figure. If the introduction already gives the framework, connect the incoming information to the first decision in one sentence. Cut textbook background on standard methods before cutting assumptions, constraints or reproducibility details.
+
+> This section formulates the packet delivery problem and describes how a relay and a channel are selected for each packet. It then explains how transmission feedback is used to adjust power on the selected link.
+
+Define the system boundary and the information available **at decision time**. Introduce the actors, time index and shared inputs once. For each distinct task, state the required output and the criterion or constraint that defines success. A distribution to learn, a choice to make and an outcome to compare can share notation without sharing an objective.
+
+Check whether another method could solve the problem as stated. If the definition already requires the proposed encoder or solver, move that detail to the relevant subsection. Keep future observations used as training targets separate from inputs available at inference.
+
+For example, “a graph network selects a relay and a channel” describes a solution. “Given the available links and the packet deadline, the controller must select a relay and a channel” states the decision. Describe the network where the reader needs to know how the candidates are compared.
+
+### Learned prediction or generation
+
+Start with the quantity produced and its use. Give the reader a path through the model, not an inventory of layers. Use short run-in headings if the manuscript already uses them.
+
+1. **Representation.** Distinguish what the model predicts from what the system needs. If controls are predicted but trajectories are executed, explain the conversion and the initial state it uses.
+2. **Encoding.** Name each input stream, what its encoder retains, and how the streams are fused. “An encoder extracts features” leaves the role of the inputs unexplained.
+3. **Decoding and interaction.** Describe the current estimate, the context used to update it and the output. For joint generation, say whose information is exchanged, at which step, and what changes as a result. Distinguish candidate futures from recorded future data.
+4. **Sampling and training.** Describe one inference path from initialization to output. Then identify the supervision for each training branch, which components participate and which parameters receive gradients. Distinguish bypassing a component from running it with frozen parameters. A loss on executed motion needs a stated path back to the predictions it trains.
+
+Explain standard operations by their function. Spend space on the nonstandard connection, its purpose and its consequence for the next step. Report exact layer sizes and routine settings in the designated setup section when needed.
+
+### Selection and constrained optimization
+
+**Selection** answers which option will be acted on. Define a candidate, exclusions, the quantities used to rank feasible options and the selected output. If two choices depend on each other, explain why a good choice of one can rule out the other. Distinguish a hard exclusion from a lower score. Explain each score by what is measured and how it affects selection. Expand only terms whose names do not make the distinction clear.
+
+**Optimization** begins with what has already been decided. State the reference, the variable that can change, the objective and the feasibility constraints. Explain what increasing a weight favors, not what the experiment is guaranteed to show. Distinguish the objective from the solver: what is proposed, which proposals are rejected, how the rest are compared and what is returned. Give the update rule only when it explains an essential design choice.
+
+A transition can do technical work: “The selected relay and channel remain fixed for the packet. Before each attempt, the controller chooses a transmit power for that link.” This makes both the decision boundary and the update frequency explicit.
+
+### Execution and feedback
+
+Walk through one cycle in time order. State what persists, how much of a plan is applied, what is observed afterward, and which decision is made again. A prediction horizon need not equal the execution interval. Distinguish numerical iterations, feedback during training and feedback from actual execution.
+
+Close the loop in words: what ends the interaction, what happens if the plan becomes infeasible, and when can selection start again? Include only transitions supported by the source. If the draft says “the plan is updated” without identifying what stays fixed, flag that ambiguity instead of inventing a policy.
+
+### When the method enables a comparison
+
+Describe one test from the starting condition to the observation used for analysis. Identify the system under test separately from its inputs and the test environment. Explain how each system receives observations and how its action changes the next state. Matched starting conditions do not imply identical trajectories. Two alternative systems run in separate tests should not appear to control the same trial together.
+
+Name the contrast the procedure makes possible. For example, “The same arrival sequence is replayed under both scheduling rules. Queue lengths then evolve as each rule serves the packets.” This says what is controlled and what is allowed to differ without predicting the result.
+
+## Connect the description to the diagram
+
+Identify the step that would be hard to reconstruct from the prose. In the packet example, the selected pair persists while power changes. Use exactly those names in the diagram and the surrounding text. For choosing views and tracing arrows, see [Designing a research figure](figure.md#model-architecture).
+
+## Equations and notation
+
+- Keep an equation when it defines the task, reveals a transformation, distinguishes choices or specifies what is optimized. Use prose for routine calculations and repeated standard updates.
+- State its purpose first. Treat the display as part of the sentence. Use “where” to define new symbols, index ranges and relevant units. Do not repeat the full notation after every display.
+- Keep one meaning per symbol and reuse it for the same quantity. Distinguish observed, predicted, proposed and applied values when the difference matters. Check signs, normalization, bounds, time indices, operators and labels against the supplied source.
+- Preserve the paper's conventions for vectors, upright labels, references and constraints such as `s.t.`. In a narrow column, break a long display at a meaningful operator rather than shrinking the type.
+
+When the sentence continues below a display, begin the definition with lowercase “where” and no new paragraph indent. Check dimensionless parameters, signs, units, and whether a larger term rewards or penalizes the behavior discussed. Explain a decision label in behavioral terms at first use. A model variable and a participant’s observed behavior can differ.
+
+**Illustrative LaTeX for subsection C**
+
+```tex
+The controller selects a feasible relay--channel pair by minimizing
+the predicted delay and energy cost,
+\begin{equation}
+  (r^\star,c^\star)=
+  \arg\min_{(r,c)\in\mathcal{F}}
+  \bigl(\hat d_{rc}+\lambda\hat e_{rc}\bigr),
+  \label{eq:pair}
+\end{equation}
+where \(\mathcal{F}\) contains the feasible pairs of relay \(r\) and
+channel \(c\). At the reference power, \(\hat d_{rc}\) and
+\(\hat e_{rc}\) denote the predicted delay and energy per packet.
+The weight \(\lambda\) converts energy into delay units.
+```
+
+Here the equation explains the joint choice. It does not choose the transmit power or guarantee delivery. Keep the manuscript's original mathematics during a wording edit. If the source and the formula disagree, identify the discrepancy before changing the mechanism.

@@ -1,0 +1,17 @@
+% Load booktabs and xcolor with the table option (or colortbl) in the preamble.
+% Input this file once before the tables. Add multirow only for spanned rows.
+% A shaded configuration need not win. Rank within each comparable block.
+\definecolor{YeFull}{HTML}{F3F3F3}
+\definecolor{YeFamily}{HTML}{EDE5F3}
+\definecolor{YeTreatment}{HTML}{E5F2FF}
+\definecolor{YeDelta}{HTML}{004C99}
+\definecolor{YeFirst}{HTML}{D1E6D8}
+\definecolor{YeSecond}{HTML}{E9F2D9}
+\newcommand{\YeGroup}[2]{\rowcolor{YeFamily}\multicolumn{#1}{c}{\itshape #2}\\}
+\newcommand{\YeFullRow}{\rowcolor{YeFull}}
+\newcommand{\YeTreatmentRow}{\rowcolor{YeTreatment}}
+\newcommand{\YeChange}[1]{\nobreak\hspace{.25em}{\scriptsize\textcolor{YeDelta}{#1}}}
+\newcommand{\YeBest}[1]{\textbf{#1}}
+\newcommand{\YeNext}[1]{\underline{#1}}
+\newcommand{\YeTopCell}[1]{\cellcolor{YeFirst}\YeBest{#1}}
+\newcommand{\YeSecondCell}[1]{\cellcolor{YeSecond}\YeNext{#1}}
