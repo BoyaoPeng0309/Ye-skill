@@ -26,7 +26,11 @@ Name the groups directly in the legend or caption, including the control. Use cl
 
 > Delivery delay under fixed and adaptive scheduling. Panels (a) and (b) show light and peak loads, respectively. Each curve gives the mean across receivers.
 
+A caption must make sense on its own. Give the comparison and the unit once. If the bars already carry their values, a short caption can be enough. For example, “Share of arriving ships that waited over two hours for a berth at each port.” Explain any unfamiliar encoding. Skip a list of every bar unless requested.
+
 ## Tables for exact comparisons
+
+Use the title or a spanning header to supply the shared context. A short header can then state the event and unit. Under “Waiting times for ships arriving at each port”, use “Port”, “Arrivals” and “Waited over 2 h (%)”. Put an unusual denominator in a note. Avoid turning a header into a definition. When only a label was requested, return that label.
 
 - Group table columns by meaning. Align numbers and vertically center row labels that span multiple lines. Use one precision per comparable group. For a ranking table with comparable results, use bold for the best value and underline for the next distinct value if the venue allows. For a paired study, lead with the contrast instead. Respect the indicated direction and state the convention once.
 - Keep the order of paired values explicit. Distinguish a percentage change from a change in percentage points. Do not format a missing measurement as zero.

@@ -16,6 +16,16 @@
 
 These are examples of intent. Read the whole instruction. “改完给我看” and “先给我看再改” authorize different actions.
 
+## Carry decisions across turns
+
+Keep track of the last accepted passage, the scope open for edits, the outstanding criticism, word budget, required structure and permission to edit files. A later change to one item leaves the others in force. Treat quoted transcripts as source material. Distinguish the author's explicit decisions from an earlier assistant's proposals.
+
+- “先提方案” asks for the recommended argument, the evidence supporting each point and what would be moved or cut. Address the author's named concern first. Skip an unsolicited full draft and file edits.
+- “第二个发现跟主线没关系” calls for reselecting the evidence or explaining what the second finding changes for the reader. Adding the paper's theme as a prefix leaves the problem unresolved.
+- “第一句读不懂” calls for a concrete new opening. Read the next sentence with it. A sentence-length report or a vocabulary list cannot substitute for a repair.
+- “再直白一些，给你更多字数” allows a definition or a second sentence. Preserve the earlier numbering and leave out secondary material already cut.
+- In a staged review, stop after the requested passage or plan. Do not automatically add praise, a menu, a comprehension question, a progress claim or an offer to edit the next section. For authorized file edits, carry them out within scope.
+
 ## Preserve the author’s own editing decisions
 
 Treat a confirmed or manually polished passage as the voice reference. Identify the preferred version from explicit instructions, including an earlier revision if the author designates it. Preserve its argument, terminology, paragraph order and characteristic phrasing unless the author explicitly opens those choices for revision. For a general deep edit, fix specific problems there and reconstruct weaker surrounding passages as needed. Do not reintroduce discarded wording from an older draft. If approved text contradicts new evidence, flag that conflict and resolve it within scope.

@@ -73,6 +73,8 @@ If an earlier study reported only an aggregate payoff gain, distinguish it from 
 
 ## Integrate numbers and references
 
+When a finding moves into the abstract, retain the comparison that actually answers the question. If adjustment changes the ordering, name the two estimates or the reversal. Describe the contrast as adjusted. Preserve which categories were pooled and the reference used. Put the detailed subgroup results in the Results section. See [the abstract guide](framing.md#draft-for-a-first-reading).
+
 Use one decisive contrast where possible. Avoid repeating every numerator as a percentage with the same “or X%” construction. For small samples, prefer counts with a denominator or an absolute difference over dramatic fold changes. Use a single clear scale. Cite exhibits in the sentence, and keep estimates and intervals out of parentheses. Preserve signs explicitly, particularly when an interval crosses zero. If a journal requires another format, follow it.
 
 **Illustrative result**

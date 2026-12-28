@@ -122,6 +122,31 @@ $ye-skill
 
 ## 🧰 写作指南
 
+### 让每个新词在第一次出现时就能读懂
+
+假设你要比较两条长短不同的道路。写方法时，把怎么算说清楚。写结果时，把两条路的差异说清楚。读者单独看表格也应该知道数字代表什么。
+
+| 位置 | 可以直接写进稿件的表达 |
+|---|---|
+| 方法 | We divided the number of repairs by the length of each route in kilometres. |
+| 结果 | The longer route required more repairs in total. Both routes needed two repairs per kilometre. |
+| 表头 | Repairs per kilometre |
+
+[全文用词示例](skills/ye-skill/references/language.md#first-use-throughout-the-paper) · [怎样把几项发现串成一篇摘要](skills/ye-skill/references/framing.md#decide-what-connects-the-findings)
+
+<details>
+<summary><strong>试试逐轮改稿与英文摘要检查</strong></summary>
+
+```text
+$ye-skill
+沿用已确认的开头和三项编号。用一句话说明每项发现回答了什么问题。
+第二项与主线脱节时，说明应该换掉哪条证据。先给方案，不改文件。
+```
+
+写定稿时可以指定字数上限。用 Python 3 运行[本地检查程序](skills/ye-skill/scripts/check_abstract.py)可以复核纯文本英文摘要的词数、编号和需要回读的句子。[使用说明](skills/ye-skill/references/framing.md#check-the-final-text)
+
+</details>
+
 | 手头的材料 | 可以交给 Ye-skill 的任务 |
 |---|---|
 | [标题、摘要与结论](skills/ye-skill/references/framing.md) | 选出最能回答问题的一项发现，核对标题和结论是否超出了证据范围。 |

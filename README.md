@@ -122,6 +122,32 @@ At initial gaps of 12 m or more, each policy recorded two collisions. One scenar
 
 ## 🧰 Writing guides
 
+### Make the first use clear throughout the paper
+
+Consider two roads of different lengths. The same comparison needs a calculation in Methods, a finding in Results and a unit in the table.
+
+| Location | Manuscript wording |
+|---|---|
+| Methods | We divided the number of repairs by the length of each route in kilometres. |
+| Results | The longer route required more repairs in total. Both routes needed two repairs per kilometre. |
+| Table heading | Repairs per kilometre |
+
+[First-use examples](skills/ye-skill/references/language.md#first-use-throughout-the-paper) · [Connecting the findings in an abstract](skills/ye-skill/references/framing.md#decide-what-connects-the-findings)
+
+<details>
+<summary><strong>Try a staged edit and check the finished abstract</strong></summary>
+
+```text
+$ye-skill
+Keep the approved opening and three numbered findings. Explain what
+each finding contributes. If the middle one feels detached, suggest a
+better comparison from the supplied evidence. Give a plan only.
+```
+
+For a finished English abstract, the [local Python 3 checker](skills/ye-skill/scripts/check_abstract.py) reports word counts, numbering and sentences to reread. Use plain text. See the [counting conventions](skills/ye-skill/references/framing.md#check-the-final-text).
+
+</details>
+
 | Starting material | Useful request |
 |---|---|
 | [Title and abstract](skills/ye-skill/references/framing.md) | Keep one decisive result and the condition that explains the contrast. Check the title against it. |

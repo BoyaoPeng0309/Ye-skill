@@ -1,4 +1,4 @@
 interface:
   display_name: "Ye-skill"
   short_description: "Draft papers, design figures and answer reviewers"
-  default_prompt: "Use $ye-skill to revise this passage. Lead with the finding and preserve the comparisons, conditions and uncertainty that affect its meaning."
+  default_prompt: "Use $ye-skill to write clear scientific prose throughout the manuscript. Make each term concrete on first use and preserve the technical meaning."

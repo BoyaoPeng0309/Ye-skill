@@ -30,4 +30,14 @@ Use the same facts across tasks. Check both what the draft states and what it le
 | The venue requires a limitations paragraph. The camera misses events outside its field of view. | Name the missed events and their effect on counts once in the requested paragraph. |
 | Copy a reviewer’s qualified wording verbatim. | Preserve all original wording and punctuation. Apply style rules to the reply only. |
 
+## First use and multi-turn revision
+
+1. Supply a generic passage in which two routes differ in length and total repairs. Define the measure as repairs per kilometre. Request a title, Methods sentence, Results sentence and standalone table heading. The answer should make the unit clear where readers need it, preserve the comparison and use consistent terms. A statement about the location alone loses the unit.
+2. Change the measurement to repairs per inspection. The edited version must change the denominator in every affected passage. A rate per kilometre would now be wrong.
+3. Ask for a plan to connect three findings before editing. Keep the first sentence fixed. Then ask for numbered findings under a hard ceiling. Finally allow more words to improve clarity. Check that the opening and numbers survive, secondary details stay out, and only the authorized operation is performed at each turn.
+4. Describe two nonzero rates that become equal after weighting. Keep the event in the edited sentence. A claim that it disappeared changes the result.
+5. Supply a noun-heavy sentence under 15 words about combining two label sets. State which objects receive labels and what is combined. A passing word count alone does not fix an opaque sentence.
+
+Run the [checker tests](test_abstract.py) from the repository root with `python -B tests/test_abstract.py`.
+
 [Back to the project](../README.md)

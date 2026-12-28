@@ -53,6 +53,8 @@ Cut implementation steps, routine calibration and the long section-by-section ro
 
 ## Carry the promise into Results
 
+For a request to rethink the whole story, begin with the supported answer. Follow [the guide to connecting findings](framing.md#decide-what-connects-the-findings). Name the unresolved decision before a contribution and the specific comparison it enables afterward. A broad application label cannot replace that link.
+
 Trace each emphasized contribution to a result paragraph that actually explains it. If the central question distinguishes two possible explanations, give the comparison between them priority over a list of subgroup estimates. Distinguish differences in group composition from differences within comparable conditions. Do not invent a decomposition, a mechanism, or a stronger claim to complete the narrative.
 
 ## Check the transition

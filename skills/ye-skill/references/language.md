@@ -1,5 +1,38 @@
 # Language and terminology
 
+## First use throughout the paper
+
+The reader should understand each new expression at the point of use. Apply this to every editable passage in either language, including headings, legends and the author's side of a reply. Read the previous sentence for context. Then read the edited sentence without your notes. If you would have to explain a word to the reader, put the plain explanation in its place.
+
+- Name the actor and the event. Replace a label for timing with what happened before or after what. Give the affected party in a collision, intervention or comparison.
+- Replace a vague category with what was counted, compared or measured. An ordinary word can still be unclear if the reader must guess its referent. Where, how often, how far and for how long answer different questions.
+- A useful technical term earns its place through precision or repeated use. Introduce it alongside its concrete meaning when that meaning is not obvious. Keep names of methods, formal variables and approved terminology intact. After first use, keep the same short term while its referent remains clear. Avoid a glossary inside the paragraph.
+- On revision, reread the first occurrence after moving or deleting text. A later definition cannot rescue an opaque opening. Where the reader can enter independently, make the referent clear again. Respect verbatim quotes, frozen text and grammar-only scope.
+- For a complete manuscript, scan all sections for reappearances of the same problem. For a local request, use surrounding context and repair only the requested text. Do not append a term-by-term report unless requested.
+
+| Location | What to make explicit | Example with fictional inputs |
+|---|---|---|
+| Title, abstract, highlights | The comparison or practical problem | Repair frequency on routes of different lengths |
+| Introduction, related work | Who must decide what, or what a prior study measured | Earlier surveys counted repairs on each route. |
+| Methods, equations | Input, operation, unit and denominator | We divided the number of repairs by the length of each route in kilometres. |
+| Results, discussion | The reference group and the direction of change | The longer route required more repairs in total. Both routes needed two repairs per kilometre. |
+| Caption, legend, table heading | Quantity and unit, readable outside the text | Repairs per kilometre |
+| Conclusion, reply | The finding or direct answer in the reader's terms | Both routes required the same number of repairs per kilometre. |
+
+**中文例子**。若资料比较的是下雨时和晴天的制动距离，直接写“雨天的制动距离比晴天长”。在表头写“制动距离（米）”。“环境差异导致制动性能劣化”既隐藏了测量对象，又多加了一层因果判断。
+
+### Translate labels into events
+
+Use the wording on the right when the source supplies the stated meaning. Apply the same reasoning on first use throughout the paper.
+
+| Shorthand | In context |
+|---|---|
+| service interruption | the train stopped between stations |
+| premature intervention | the driver braked before the warning sounded |
+| signal loss | the receiver stopped receiving position updates |
+| collision involvement | another vehicle hit the parked car |
+| fleet composition | the share of cars, vans and trucks in the fleet |
+
 ## Author defaults for new and revised prose
 
 Apply these to manuscript prose, abstracts, highlights, captions, table notes and the author's side of replies. Follow an explicit narrower request, verbatim material and required venue style first. Preserve technical names and meaningful punctuation. When polishing an accepted passage, fix only the concrete issue in scope.
@@ -26,12 +59,28 @@ Scan for unsolicited disclaimers, invented objections, ritual future work, repea
 
 Use the term that matches the input. Speed traces support deceleration timing. Brake records support brake timing. If the reviewer explicitly asks whether detection times were recorded, answer that question using the supplied records. Keep it out of an unrelated Results paragraph.
 
+### Can a new reader follow the sentence?
+
+Read the opening on its own. Identify the concrete subject, the main verb and the problem a reader can picture. If an explanatory gloss is needed, put the meaning in the sentence itself. Give an action to the actor who performs it. Use two sentences when raw inputs become annotations and those annotations become records. Avoid a noun chain even in a sentence under 15 words.
+
+| What the material specifies | Possible wording |
+|---|---|
+| More inspections in one district, counts of damaged bridges, no rate comparison yet | Inspectors checked more bridges in the northern district. They also found more damaged bridges there. |
+| A model labels frames and sensor traces separately, then labels are combined by event | The model labeled camera frames and sensor traces separately. We combined the labels for each event. |
+| Travel measured as vehicle kilometres on each route | We measured how far vehicles traveled on each route. |
+| The estimated excess over a reference falls to zero after weighting | After weighting, the estimated rates were equal in the two groups. |
+| The interval for the difference includes zero, with a nonzero point estimate | The estimated difference was 2 percentage points. The 95% confidence interval ranged from −1 to 5 percentage points. |
+
+Name the actual quantity on first use. For example, exposure could mean distance traveled, time in service or the number of encounters. Use the source definition. When the comparison concerns the places vehicles travel, name those places. When it concerns distance or time, retain the quantity. If the quantity is undefined and dispensable, omit the term. If essential, retain its established name and ask for the missing definition when needed. Never invent a convenient proxy. Do the same check for Chinese shorthand such as 暴露、构成、失效 and 响应.
+
+Before accepting a simpler sentence, check the meaning in reverse. Compare the new sentence with the original actor, unit, denominator, baseline, direction, time order and strength of evidence. A change in an adjusted estimate differs from a change in the world. Zero excess leaves the baseline risk intact. Distinguish percentages from percentage points, reweighting from matching, a category label from a recorded event, and a sequence from a cause. Keep distinct groups distinct. When space is tight, omit an optional comparison in full before changing its meaning.
+
 ### Punctuation and rhythm
 
 - Write direct sentences. Avoid explanatory colons, semicolons, em dashes and parenthetical en dashes (including their LaTeX equivalents), decorative quotation marks, list separators such as 、 and ornamental middle dots. Write the relation as a verb or split the sentence. Never replace every dash with a comma.
 - In Results prose, keep numbers, percentages, counts, intervals, variable reminders and side explanations out of parentheses. Cite the exhibit within the sentence. Keep subfigure labels such as Fig. 2(a), formal definitions, equation numbers and required citation syntax. Avoid stacked or nested asides throughout.
 - Retain verbatim quotations, reviewer wording, conventional compound hyphens, person names, numerical ranges, minus signs, ratios, times, unit products, mathematical syntax, URLs, file paths, code, citation keys, bibliography and LaTeX commands. Apply prose rules inside editable caption text without altering commands or identifiers.
-- Aim for one relation per sentence. Most English sentences can fit 12 to 22 words. Vary the rhythm and keep a comparison together. Do not pad short findings or split off a condition just to hit a word count.
+- Aim for one relation per sentence. Keep the main verb early. Inspect openings over 18 words and sentences over 22 words for a delayed verb, embedded clause or second claim. Apply an explicit user limit when given. Check shorter sentences for abstract shorthand too. Vary the rhythm and keep a comparison together. Do not pad short findings or split off a condition just to hit a word count.
 - Avoid rhetorical questions, double negatives and stock contrasts such as “not X but Y” or “并非……而是……”. State the supported relationship directly. Preserve a true negative result, a necessary exclusion or a limit on causal inference. Never turn an inconclusive difference into equivalence.
 - Replace mechanical First / Second / Third openings and chains of moreover or furthermore with the condition, object or comparison linking consecutive sentences. Remove trailing lists such as “highlighting X, underscoring Y, and demonstrating Z.” Give a genuinely new consequence its own sentence.
 
@@ -89,7 +138,7 @@ Give each sentence one main action. Use familiar words even in technical passage
 | Mechanism | The scheduler assigns the earliest slot to the shortest queue. |
 | Observation | Queueing delay increased during the morning peak. |
 
-Prefer conventional passive phrasing for procedures, estimates and references to figures or tables. Avoid making a figure or table the speaking subject of shows, reports, plots, links or demonstrates. Use “The estimates are summarized in Table 2” when introducing the display itself. For a finding, lead with the quantity and condition, as in “At peak demand, mean delay fell from 24 to 16 ms with adaptive scheduling, as summarized in Table 2.” Place the reference next to the evidence it identifies. Avoid stacked prepositions and numbers followed by a dangling “in Table 2.” For a camera view, write “In the left camera view of Fig. 4(a), a truck obscured the crossing.” Use a short reporting sentence when the next sentence needs to carry a long numerical comparison. Vary the wording across paragraphs. Prefer an active verb when a reader needs to know which component makes a decision. Limit repeated “we” openings. Avoid replacing every “we” with “this paper” or an impersonal passive. Use the present tense for definitions and figure contents. Match the surrounding prose for completed procedures and observations.
+Use a passive construction when the measured quantity or procedure deserves emphasis. Use a direct subject and verb for the problem and the main finding. Avoid making a figure or table the speaking subject of shows, reports, plots, links or demonstrates. Use “The estimates are summarized in Table 2” when introducing the display itself. For a finding, lead with the quantity and condition, as in “At peak demand, mean delay fell from 24 to 16 ms with adaptive scheduling, as summarized in Table 2.” Place the reference next to the evidence it identifies. Avoid stacked prepositions and numbers followed by a dangling “in Table 2.” For a camera view, write “In the left camera view of Fig. 4(a), a truck obscured the crossing.” Use a short reporting sentence when the next sentence needs to carry a long numerical comparison. Vary the wording across paragraphs. Prefer an active verb when a reader needs to know which component makes a decision. Limit repeated “we” openings. Avoid replacing every “we” with “this paper” or an impersonal passive. Use the present tense for definitions and figure contents. Match the surrounding prose for completed procedures and observations.
 
 ## Make vague language concrete
 
